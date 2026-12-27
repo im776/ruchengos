@@ -133,7 +133,11 @@
   <div class="wrap">
     <h2 class="title">Build it yourself</h2>
     <p class="sub">The repository tracks only the sources needed to rebuild the images (~17 MB / 433 files); every artifact can be regenerated.</p>
-<pre><span class="c"># 1) one-off: add the packages introduced in v5 (kdialog / whiptail / installer deps…)</span>
+<pre><span class="c"># 0) get the code</span>
+git clone https://github.com/im776/ruchengos.git
+cd ruchengos
+
+<span class="c"># 1) one-off: add the packages introduced in v5 (kdialog / whiptail / installer deps…)</span>
 sudo bash add-v5-packages.sh
 <span class="c"># 2) generate the staged files (launchers, icons, skel configs, assistant, installer…)</span>
 python3 make-assets.py

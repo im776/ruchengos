@@ -31,12 +31,13 @@
   <div class="ver">Rucheng OS · 1.0</div>
   <p class="lead">基于 Ubuntu 24.04 + KDE Plasma 的可启动 Linux，内置<b>如承</b> —— 一个住在任务栏里的 AI 助手。<br>开机就有一个能用的中文桌面，也能两分钟装进硬盘。</p>
   <div class="cta">
-    <a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">下载 ISO</a>
+    <a class="btn btn-primary" href="https://gh-proxy.com/#https://github.com/im776/ruchengos/releases">下载 ISO（国内加速）</a>
     <a class="btn btn-ghost" href="https://github.com/im776/ruchengos">GitHub 源码</a>
   </div>
   <div class="meta">
     <span>x86_64</span><span>BIOS + UEFI 双启动</span><span>Live + 安装器双 ISO</span><span>MIT / GPLv3</span>
   </div>
+  <p style="margin-top:14px"><a class="muted-link" href="https://github.com/im776/ruchengos/releases">或直连 github.com 下载</a></p>
 </section>
 
 <section id="features">
@@ -108,23 +109,25 @@
 <section id="download">
   <div class="wrap">
     <h2 class="title">下载</h2>
-    <p class="sub">两个 ISO、同一份系统，区别只在开机默认进哪儿。都在 1.8 GB 左右。</p>
+    <p class="sub">两个 ISO、同一份系统，区别只在开机默认进哪儿。都在 1.8 GB 左右。<br>国内直连 GitHub 慢的话，用带「国内加速」的按钮（走 gh-proxy）；每个按钮旁边都留了 GitHub 直连。</p>
     <div class="dl">
       <div class="card">
         <h3>rucheng-os-1.0-amd64.iso <span class="tag">Live 桌面</span></h3>
         <p>开机直接进桌面（适合先试玩）。桌面开始菜单里也有「安装如承 OS」，可在 Live 会话里装到硬盘。</p>
-        <div class="go"><a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">去 Releases 下载</a></div>
+        <div class="go"><a class="btn btn-primary" href="https://gh-proxy.com/#https://github.com/im776/ruchengos/releases">下载（国内加速）</a><a class="btn-link" href="https://github.com/im776/ruchengos/releases">GitHub 直连</a></div>
       </div>
       <div class="card">
         <h3>rucheng-os-1.0-installer-amd64.iso <span class="tag gray">安装器</span></h3>
         <p>开机直接进文本安装器（英文界面，因为文本控制台没有 CJK 字体）。3 秒内按任意键可改选 Live 桌面 / Safe graphics / Rescue。</p>
-        <div class="go"><a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">去 Releases 下载</a></div>
+        <div class="go"><a class="btn btn-primary" href="https://gh-proxy.com/#https://github.com/im776/ruchengos/releases">下载（国内加速）</a><a class="btn-link" href="https://github.com/im776/ruchengos/releases">GitHub 直连</a></div>
       </div>
     </div>
     <div class="note">
       <strong>下载前先看一眼：</strong>ISO 单个 1.8 GB，不进 git 仓库，以 Release 附件发布；同目录有 <code class="inline">*.sha256</code> 校验值。
       默认账号 <code class="inline">rucheng</code>、密码 <code class="inline">rucheng</code>（sudo 免密）—— <strong>不要在存有真实数据、或不可信的物理环境里直接跑</strong>。
       另外镜像未做 Secure Boot 签名，真机需先在固件里关掉 Secure Boot。
+      <br><br><b>加速下载的小技巧：</b>Release 发布后，附件可以直接走 gh-proxy 的路径式链接（对文件真正有效）——
+      <code class="inline">https://gh-proxy.com/https://github.com/im776/ruchengos/releases/download/&lt;tag&gt;/&lt;文件名&gt;</code>。
     </div>
   </div>
 </section>
@@ -133,7 +136,11 @@
   <div class="wrap">
     <h2 class="title">自己构建</h2>
     <p class="sub">仓库只跟踪「能重建出镜像的源」（约 17 MB / 433 个文件），产物全部可重新生成。</p>
-<pre><span class="c"># 1) 一次性：补装 v5 新增的系统包（kdialog / whiptail / 安装器依赖…）</span>
+<pre><span class="c"># 0) 取代码（国内可走 gh-proxy 加速；直连把 gh-proxy.com/ 前缀去掉即可）</span>
+git clone https://gh-proxy.com/https://github.com/im776/ruchengos.git
+cd ruchengos
+
+<span class="c"># 1) 一次性：补装 v5 新增的系统包（kdialog / whiptail / 安装器依赖…）</span>
 sudo bash add-v5-packages.sh
 <span class="c"># 2) 生成待装文件（启动器、图标、skel 配置、助手、安装器…）</span>
 python3 make-assets.py
