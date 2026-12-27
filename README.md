@@ -159,6 +159,12 @@ persist.img         VM 持久化盘
 - **GRUB 不再等菜单**：`timeout_style=hidden` + `timeout=3`（原来是可见菜单等 1~4 秒）。
 - 想再快，最大的一块是 **initrd 有 121MB**（`/etc/initramfs-tools/initramfs.conf` 是 `MODULES=most`）：改 `MODULES=dep` 能砍到 30~40MB，但 Live 的介质/磁盘驱动可能漏，**必须在真机上验过再改**，这里没动。
 
+## 许可
+
+- **本项目自己写的部分**（构建脚本、`branding/assistant|installer|system|grub`、图标、壁纸、开机素材、文档）：**MIT**，见 `LICENSE`。
+- **`branding/fluent-src/**`**（上游 Fluent-kde，作者 Vince Liuice）与 **`branding/fluent/**`**（由它改造的产物，属派生作品）：**GPLv3**，见 `branding/fluent-src/LICENSE`。
+- 详细的第三方清单与范围划分见 `NOTICE`；如承 Agent 本体不在本仓库（<https://github.com/im776/rucheng>）。
+
 ## 已知限制
 
 - 仅 x86_64；未加 Secure Boot 签名（真机需关 Secure Boot）。

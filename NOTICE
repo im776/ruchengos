@@ -1,0 +1,41 @@
+# 许可范围与第三方声明（NOTICE）
+
+`LICENSE` 里的 **MIT 只覆盖本项目自己编写的部分**：构建脚本（`build-iso.sh` / `branding.sh` /
+`make-assets.py` / `gen-boot.py` / `vm.sh` …）、`branding/assistant/`、`branding/installer/`、
+`branding/system/`、`branding/grub/` 的主题与素材、图标、壁纸、`captured/`、README 等。
+
+下面这些**不是 MIT**，按各自原许可分发。
+
+## 1. Fluent-kde 主题 —— GPLv3
+
+| 路径 | 说明 |
+| --- | --- |
+| `branding/fluent-src/**` | 上游 Fluent-kde 原始文件 |
+| `branding/fluent/**` | 本项目改造后的产物（`make-fluent.py` 改色 / 换圆按钮 / 拼 Plasma 主题） |
+
+- 上游：**Fluent-kde** — Vince Liuice <vinceliuice@hotmail.com>，<https://github.com/vinceliuice/Fluent-kde>
+- 许可：**GNU General Public License v3.0**。全文见 `branding/fluent-src/LICENSE`
+  （上游另有一份在 `branding/fluent-src/aurorae/Fluent-round-light/LICENSE`），作者名单见 `branding/fluent-src/AUTHORS`。
+- `branding/fluent/**` 是上游文件的**派生作品**，所以**同样按 GPLv3 分发**，不能改成 MIT。
+  它会作为镜像文件被装进 `/usr/share/aurorae/themes/Fluent-round-light`、`/usr/share/Kvantum/Fluent-round`、
+  `/usr/share/plasma/desktoptheme/Fluent-round-light`（许可证与作者名单也一起装到
+  `/usr/share/doc/rucheng-fluent/{LICENSE,AUTHORS}`）。
+- 对应的上游源码就在 `branding/fluent-src/`，满足 GPLv3 对源码提供的要求。
+
+## 2. 字体（只用于生成素材，字体文件本身不入仓库）
+
+- `branding/grub/fonts/*.pf2`：由 **DejaVu Sans** 用 `grub-mkfont` 生成。
+  DejaVu 许可（Bitstream Vera + Arev，宽松、允许再分发）：<https://dejavu-fonts.github.io/License.html>
+- `branding/grub/idle.png` 上的中文提示用 **Noto Sans CJK**（SIL OFL 1.1）渲染。
+  OFL 约束字体文件本身，对渲染出来的图片没有约束。
+
+## 3. 如承（Rucheng）Agent 本体 —— 不在本仓库
+
+`/opt/rucheng/rucheng`（C++20 内核 + 本地 web 前端）由构建过程从外部取：`make-assets.py` 优先读
+`/tmp/rucheng`，不在就退回 `rootfs/opt/rucheng`。它有自己的仓库和许可：
+<https://github.com/im776/rucheng>。
+
+## 4. 镜像里的系统组件
+
+Ubuntu 24.04、KDE Plasma、Microsoft Edge 等按各自许可分发，与本仓库的 MIT 无关；
+它们的 `.deb` 缓存（`pkgs/`）和装好的 chroot（`rootfs/`）都在 `.gitignore` 里，不在仓库中。
