@@ -1,6 +1,6 @@
 # Rucheng OS 1.0 (如承 OS · Deep Blue v3)
 
-English | [中文](README.md)
+English | [中文](README.md) | [Website](https://im776.github.io/ruchengos/en.html)
 
 A bootable Live system based on **Ubuntu 24.04 (noble) + KDE Plasma 5.27**, shipping
 **[Rucheng (如承)](https://github.com/im776/rucheng)** — a C++20 agent core with a local web UI.

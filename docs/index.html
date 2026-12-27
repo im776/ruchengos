@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如承 OS — 自带 AI 助手的 Linux 桌面</title>
+<meta name="description" content="如承 OS：基于 Ubuntu 24.04 + KDE Plasma 的可启动 Linux，内置如承 Agent（C++20 内核 + 本地 Web UI）。Live 与安装器双 ISO，BIOS/UEFI 双启动，2 分钟装到硬盘。">
+<meta property="og:title" content="如承 OS 1.0">
+<meta property="og:description" content="基于 Ubuntu 24.04 + KDE Plasma，内置如承 AI 助手。Live + 安装器双 ISO。">
+<meta property="og:image" content="img/desktop.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="img/icon-128.png" alt="如承 OS"> 如承 OS</a>
+  <nav>
+    <a href="#features">特性</a>
+    <a href="#shots">截图</a>
+    <a href="#download">下载</a>
+    <a href="#build">自己构建</a>
+  </nav>
+  <a class="lang" href="en.html">English</a>
+</header>
+
+<section class="hero" id="top">
+  <img class="logo" src="img/icon-512.png" alt="如承 OS 图标">
+  <h1>如承 OS</h1>
+  <div class="ver">Rucheng OS · 1.0</div>
+  <p class="lead">基于 Ubuntu 24.04 + KDE Plasma 的可启动 Linux，内置<b>如承</b> —— 一个住在任务栏里的 AI 助手。<br>开机就有一个能用的中文桌面，也能两分钟装进硬盘。</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">下载 ISO</a>
+    <a class="btn btn-ghost" href="https://github.com/im776/ruchengos">GitHub 源码</a>
+  </div>
+  <div class="meta">
+    <span>x86_64</span><span>BIOS + UEFI 双启动</span><span>Live + 安装器双 ISO</span><span>MIT / GPLv3</span>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2 class="title">不是又一个换了壁纸的发行版</h2>
+    <p class="sub">主题、开机流程、助手、安装器都是自己写的，一路做到能装进硬盘。</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">💬</div>
+        <h3>如承就住在任务栏</h3>
+        <p>Win10 风格搜索框 + 圆形 R 按钮。回车直接提问，面板里流式对话；本地快捷指令（<code>锁屏</code> <code>关机</code> <code>截图</code> <code>持久化用量</code>）不耗 token、不联网。</p>
+      </div>
+      <div class="card">
+        <div class="ico">🛠</div>
+        <h3>失败命令一键「让如承修」</h3>
+        <p>交互式 shell 里命令非零退出就记下来，面板弹出琥珀色提示条，一点自动分析修复。落盘与外发前都会<b>脱敏</b>（令牌 / 密码 / URL 凭据）。</p>
+      </div>
+      <div class="card">
+        <div class="ico">📀</div>
+        <h3>两分钟装到硬盘</h3>
+        <p>安装器 ISO 开机直接进文本安装器：GPT 三分区（ESP + bios_grub + ext4），UEFI/BIOS 双装。装完就是一块能独立启动的盘。</p>
+      </div>
+      <div class="card">
+        <div class="ico">✨</div>
+        <h3>开机三段式品牌</h3>
+        <p>GRUB 隐藏菜单（3 秒内按任意键才弹）→ Plymouth 深空蓝点环 → KSplash。每个画面都是如承蓝，不是 KDE 默认。</p>
+      </div>
+      <div class="card">
+        <div class="ico">🪟</div>
+        <h3>Win10 浅色 + Fluent 圆角</h3>
+        <p>以 GPLv3 的 Fluent Round 为底改色：真圆角窗口、左对齐标题、自绘 22px 圆形按钮（<code>—</code> / 双框 / <code>✕</code> 悬停变红）。</p>
+      </div>
+      <div class="card">
+        <div class="ico">💾</div>
+        <h3>持久化，还会提醒你</h3>
+        <p>改壁纸、装软件、存文件，重启后都在（casper-rw）。用到 90% 会弹通知；纯内存模式则不打扰你。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="shots">
+  <div class="wrap">
+    <h2 class="title">实机截图</h2>
+    <p class="sub">全部是在 QEMU（KVM + UEFI）里真实启动后抓的屏幕，不是设计稿。</p>
+    <div class="shots">
+      <figure class="shot"><a href="img/desktop.jpg"><img src="img/desktop.jpg" alt="如承 OS 桌面" loading="lazy"></a>
+        <figcaption>桌面：Win10 浅色任务栏 + 如承搜索框 + hero 壁纸</figcaption></figure>
+      <figure class="shot"><a href="img/assistant.jpg"><img src="img/assistant.jpg" alt="如承助手面板" loading="lazy"></a>
+        <figcaption>如承助手面板：面板打开即拉起本地服务，SSE 逐字回复</figcaption></figure>
+      <figure class="shot"><a href="img/chat.jpg"><img src="img/chat.jpg" alt="如承对话" loading="lazy"></a>
+        <figcaption>如承本体：Edge App 模式的无地址栏窗口（C++20 内核 + 本地 Web UI）</figcaption></figure>
+      <figure class="shot"><a href="img/buttons.jpg"><img src="img/buttons.jpg" alt="圆角窗口与圆形按钮" loading="lazy"></a>
+        <figcaption>Fluent 圆角窗口 + 自绘圆形按钮（最大化后变双叠框还原）</figcaption></figure>
+      <figure class="shot"><a href="img/grub.jpg"><img src="img/grub.jpg" alt="GRUB 菜单" loading="lazy"></a>
+        <figcaption>GRUB：默认隐藏，3 秒内按任意键弹出；含「不保存」「Safe graphics」「Rescue」</figcaption></figure>
+      <figure class="shot"><a href="img/plymouth.jpg"><img src="img/plymouth.jpg" alt="Plymouth 开机画面" loading="lazy"></a>
+        <figcaption>Plymouth 开机画面（two-step 模块 + 24 帧点环动画）</figcaption></figure>
+      <figure class="shot"><a href="img/ksplash.jpg"><img src="img/ksplash.jpg" alt="KSplash 启动闪屏" loading="lazy"></a>
+        <figcaption>KSplash 闪屏（LNF 的 splash 已换成如承版）</figcaption></figure>
+      <figure class="shot"><a href="img/login.jpg"><img src="img/login.jpg" alt="SDDM 登录屏" loading="lazy"></a>
+        <figcaption>SDDM 登录屏（默认自动登录，账号 rucheng / rucheng）</figcaption></figure>
+      <figure class="shot"><a href="img/persistence.jpg"><img src="img/persistence.jpg" alt="持久化验证" loading="lazy"></a>
+        <figcaption>持久化验证：写入的文件与壁纸改动经过重启仍保留</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2 class="title">下载</h2>
+    <p class="sub">两个 ISO、同一份系统，区别只在开机默认进哪儿。都在 1.8 GB 左右。</p>
+    <div class="dl">
+      <div class="card">
+        <h3>rucheng-os-1.0-amd64.iso <span class="tag">Live 桌面</span></h3>
+        <p>开机直接进桌面（适合先试玩）。桌面开始菜单里也有「安装如承 OS」，可在 Live 会话里装到硬盘。</p>
+        <div class="go"><a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">去 Releases 下载</a></div>
+      </div>
+      <div class="card">
+        <h3>rucheng-os-1.0-installer-amd64.iso <span class="tag gray">安装器</span></h3>
+        <p>开机直接进文本安装器（英文界面，因为文本控制台没有 CJK 字体）。3 秒内按任意键可改选 Live 桌面 / Safe graphics / Rescue。</p>
+        <div class="go"><a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">去 Releases 下载</a></div>
+      </div>
+    </div>
+    <div class="note">
+      <strong>下载前先看一眼：</strong>ISO 单个 1.8 GB，不进 git 仓库，以 Release 附件发布；同目录有 <code class="inline">*.sha256</code> 校验值。
+      默认账号 <code class="inline">rucheng</code>、密码 <code class="inline">rucheng</code>（sudo 免密）—— <strong>不要在存有真实数据、或不可信的物理环境里直接跑</strong>。
+      另外镜像未做 Secure Boot 签名，真机需先在固件里关掉 Secure Boot。
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="build">
+  <div class="wrap">
+    <h2 class="title">自己构建</h2>
+    <p class="sub">仓库只跟踪「能重建出镜像的源」（约 17 MB / 433 个文件），产物全部可重新生成。</p>
+<pre><span class="c"># 1) 一次性：补装 v5 新增的系统包（kdialog / whiptail / 安装器依赖…）</span>
+sudo bash add-v5-packages.sh
+<span class="c"># 2) 生成待装文件（启动器、图标、skel 配置、助手、安装器…）</span>
+python3 make-assets.py
+<span class="c"># 3) 装进 chroot，生成 LNF / SDDM 主题 / 配色</span>
+sudo bash branding.sh
+<span class="c"># 4) 出两个 ISO：Live + 安装器（squashfs 只压一次）</span>
+sudo bash build-iso.sh
+
+<span class="c"># 虚拟机里试（KVM + UEFI，自动挂 persist.img）</span>
+bash vm.sh                 <span class="c"># 图形窗口</span>
+bash vm.sh --headless      <span class="c"># 无头 + monitor + SSH 2222</span>
+bash vm.sh --gl            <span class="c"># virtio-vga-gl 硬件加速，KDE 更顺</span>
+bash run-install-vm.sh     <span class="c"># 用一次性磁盘试安装器</span></pre>
+    <table>
+      <tr><th>里面有什么</th><th>版本</th></tr>
+      <tr><td>桌面</td><td>KDE Plasma 5.27（zh_CN、Noto CJK、fcitx5 拼音 Ctrl+Space）</td></tr>
+      <tr><td>如承</td><td>0.5.0（C++20 内核 + 本地 Web UI，装在 /opt/rucheng）</td></tr>
+      <tr><td>浏览器</td><td>Microsoft Edge 142（默认浏览器，策略关掉首次运行向导/同步/遥测）</td></tr>
+      <tr><td>内核</td><td>Linux 6.8（linux-image-generic + linux-firmware）</td></tr>
+      <tr><td>包数 / 体积</td><td>1076+ 个包 / ISO 约 1.8 GB</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>如承 OS 1.0 — Rucheng OS</span>
+      <a href="https://github.com/im776/ruchengos">ruchengos</a>
+      <a href="https://github.com/im776/rucheng">如承本体</a>
+      <a href="https://github.com/im776/ruchengos/blob/main/README.md">README</a>
+      <a href="https://github.com/im776/ruchengos/blob/main/NOTICE">NOTICE</a>
+      <span class="sp"></span>
+      <a href="en.html">English</a>
+    </div>
+    <p style="margin:14px 0 0; font-size:13px; color:#7b8db1">
+      本项目自己编写部分为 MIT 许可；<code style="color:#9db2d8">branding/fluent*</code> 源自 Fluent-kde（Vince Liuice），按 GPLv3 分发。详见 NOTICE。
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

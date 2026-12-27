@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rucheng OS — a Linux desktop with an AI assistant built in</title>
+<meta name="description" content="Rucheng OS: a bootable Linux built on Ubuntu 24.04 + KDE Plasma, shipping the Rucheng agent (C++20 core + local web UI). Live and installer ISOs, BIOS/UEFI, installs to disk in minutes.">
+<meta property="og:title" content="Rucheng OS 1.0">
+<meta property="og:description" content="Ubuntu 24.04 + KDE Plasma with the Rucheng AI assistant built in. Live + installer ISOs.">
+<meta property="og:image" content="img/desktop.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="img/icon-128.png" alt="Rucheng OS"> Rucheng OS</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#shots">Screenshots</a>
+    <a href="#download">Download</a>
+    <a href="#build">Build</a>
+  </nav>
+  <a class="lang" href="index.html">中文</a>
+</header>
+
+<section class="hero" id="top">
+  <img class="logo" src="img/icon-512.png" alt="Rucheng OS icon">
+  <h1>Rucheng OS</h1>
+  <div class="ver">Rucheng OS · 1.0</div>
+  <p class="lead">A bootable Linux built on Ubuntu 24.04 + KDE Plasma, with <b>Rucheng</b> — an AI assistant that lives in the taskbar — built in.<br>You get a usable desktop on first boot, and you can install it to a disk in minutes.</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">Download ISO</a>
+    <a class="btn btn-ghost" href="https://github.com/im776/ruchengos">Source on GitHub</a>
+  </div>
+  <div class="meta">
+    <span>x86_64</span><span>BIOS + UEFI</span><span>Live + installer ISOs</span><span>MIT / GPLv3</span>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2 class="title">Not just another respin with a new wallpaper</h2>
+    <p class="sub">The theme, boot chain, assistant and installer were all written for this project — and it installs to a real disk.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">💬</div>
+        <h3>Rucheng lives in your taskbar</h3>
+        <p>A Win10-style search box plus a round R button. Hit Enter to ask, chat in the panel with streamed replies. Local quick commands (<code>锁屏</code> lock, <code>关机</code> power off, <code>截图</code> screenshot, <code>持久化用量</code> disk usage) cost no tokens and work offline.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🛠</div>
+        <h3>One click and Rucheng fixes the command</h3>
+        <p>When an interactive shell command exits non-zero it is recorded, and the panel shows an amber bar — click it and Rucheng analyses the failure. Everything is <b>redacted</b> before it touches disk or leaves the machine.</p>
+      </div>
+      <div class="card">
+        <div class="ico">📀</div>
+        <h3>Installs to disk in minutes</h3>
+        <p>The installer ISO boots straight into a text installer: GPT with three partitions (ESP + bios_grub + ext4), grub-install for both UEFI and BIOS. The result boots on its own without the ISO.</p>
+      </div>
+      <div class="card">
+        <div class="ico">✨</div>
+        <h3>A three-stage branded boot</h3>
+        <p>Hidden GRUB menu (press any key within 3 s) → Plymouth deep-blue dot ring → KSplash. Every screen is Rucheng blue, none of it is KDE default.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🪟</div>
+        <h3>Win10 light + Fluent rounding</h3>
+        <p>Recoloured from the GPLv3 Fluent Round theme: genuinely rounded windows, left-aligned titles, hand-drawn 22px round buttons (<code>—</code> / double box / <code>✕</code> turning red on hover).</p>
+      </div>
+      <div class="card">
+        <div class="ico">💾</div>
+        <h3>Persistence that warns you</h3>
+        <p>Change the wallpaper, install packages, save files — they survive a reboot (casper-rw). At 90% full you get a notification; in RAM-only mode it stays quiet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="shots">
+  <div class="wrap">
+    <h2 class="title">Screenshots</h2>
+    <p class="sub">All captured from a real boot under QEMU (KVM + UEFI) — not mockups.</p>
+    <div class="shots">
+      <figure class="shot"><a href="img/desktop.jpg"><img src="img/desktop.jpg" alt="Rucheng OS desktop" loading="lazy"></a>
+        <figcaption>Desktop: light Win10-style taskbar, Rucheng search box, hero wallpaper</figcaption></figure>
+      <figure class="shot"><a href="img/assistant.jpg"><img src="img/assistant.jpg" alt="Rucheng Assistant panel" loading="lazy"></a>
+        <figcaption>Assistant panel: starting it launches the local service; replies stream over SSE</figcaption></figure>
+      <figure class="shot"><a href="img/chat.jpg"><img src="img/chat.jpg" alt="Rucheng chat" loading="lazy"></a>
+        <figcaption>Rucheng itself: an Edge app-mode window with no address bar (C++20 core + local web UI)</figcaption></figure>
+      <figure class="shot"><a href="img/buttons.jpg"><img src="img/buttons.jpg" alt="Rounded window and round buttons" loading="lazy"></a>
+        <figcaption>Fluent rounded windows with hand-drawn round buttons (restore turns into a double box)</figcaption></figure>
+      <figure class="shot"><a href="img/grub.jpg"><img src="img/grub.jpg" alt="GRUB menu" loading="lazy"></a>
+        <figcaption>GRUB: hidden by default, any key within 3 s reveals it; includes "no save", Safe graphics, Rescue</figcaption></figure>
+      <figure class="shot"><a href="img/plymouth.jpg"><img src="img/plymouth.jpg" alt="Plymouth splash" loading="lazy"></a>
+        <figcaption>Plymouth splash (two-step module with a 24-frame dot ring)</figcaption></figure>
+      <figure class="shot"><a href="img/ksplash.jpg"><img src="img/ksplash.jpg" alt="KSplash" loading="lazy"></a>
+        <figcaption>KSplash (the look-and-feel splash replaced with the Rucheng one)</figcaption></figure>
+      <figure class="shot"><a href="img/login.jpg"><img src="img/login.jpg" alt="SDDM login" loading="lazy"></a>
+        <figcaption>SDDM login screen (auto-login by default; account rucheng / rucheng)</figcaption></figure>
+      <figure class="shot"><a href="img/persistence.jpg"><img src="img/persistence.jpg" alt="Persistence check" loading="lazy"></a>
+        <figcaption>Persistence check: files written and the wallpaper change survive a reboot</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2 class="title">Download</h2>
+    <p class="sub">Two ISOs, one system — the only difference is what boots by default. About 1.8 GB each.</p>
+    <div class="dl">
+      <div class="card">
+        <h3>rucheng-os-1.0-amd64.iso <span class="tag">Live desktop</span></h3>
+        <p>Boots straight to the desktop (good for trying it out). The start menu also offers "Install Rucheng OS", so you can install to a disk from the live session.</p>
+        <div class="go"><a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">Get it from Releases</a></div>
+      </div>
+      <div class="card">
+        <h3>rucheng-os-1.0-installer-amd64.iso <span class="tag gray">Installer</span></h3>
+        <p>Boots straight into the text installer (English UI — the text console has no CJK font). Press a key within 3 seconds to pick the live desktop, Safe graphics or Rescue instead.</p>
+        <div class="go"><a class="btn btn-primary" href="https://github.com/im776/ruchengos/releases">Get it from Releases</a></div>
+      </div>
+    </div>
+    <div class="note">
+      <strong>Read this first:</strong> each ISO is 1.8 GB and is published as a Release asset (not committed to git); checksums are in <code class="inline">*.sha256</code>.
+      The default account is <code class="inline">rucheng</code> with password <code class="inline">rucheng</code> (passwordless sudo) — <strong>do not run it on a machine holding real data, or in an untrusted environment</strong>.
+      The image is not Secure Boot signed either, so disable Secure Boot in firmware on real hardware.
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="build">
+  <div class="wrap">
+    <h2 class="title">Build it yourself</h2>
+    <p class="sub">The repository tracks only the sources needed to rebuild the images (~17 MB / 433 files); every artifact can be regenerated.</p>
+<pre><span class="c"># 1) one-off: add the packages introduced in v5 (kdialog / whiptail / installer deps…)</span>
+sudo bash add-v5-packages.sh
+<span class="c"># 2) generate the staged files (launchers, icons, skel configs, assistant, installer…)</span>
+python3 make-assets.py
+<span class="c"># 3) install into the chroot, generate L&amp;F / SDDM theme / colour schemes</span>
+sudo bash branding.sh
+<span class="c"># 4) produce both ISOs (Live + installer); the squashfs is compressed once</span>
+sudo bash build-iso.sh
+
+<span class="c"># try it in a VM (KVM + UEFI, persist.img attached automatically)</span>
+bash vm.sh                 <span class="c"># GUI window</span>
+bash vm.sh --headless      <span class="c"># headless + monitor + SSH on 2222</span>
+bash vm.sh --gl            <span class="c"># virtio-vga-gl hardware GL, much smoother KDE</span>
+bash run-install-vm.sh     <span class="c"># test the installer against a scratch disk</span></pre>
+    <table>
+      <tr><th>What's inside</th><th>Version</th></tr>
+      <tr><td>Desktop</td><td>KDE Plasma 5.27 (zh_CN, Noto CJK, fcitx5 pinyin on Ctrl+Space)</td></tr>
+      <tr><td>Rucheng</td><td>0.5.0 (C++20 core + local web UI, installed in /opt/rucheng)</td></tr>
+      <tr><td>Browser</td><td>Microsoft Edge 142 (default browser; policy disables first-run wizard, sync and telemetry)</td></tr>
+      <tr><td>Kernel</td><td>Linux 6.8 (linux-image-generic + linux-firmware)</td></tr>
+      <tr><td>Packages / size</td><td>1076+ packages / ~1.8 GB ISO</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <span>Rucheng OS 1.0</span>
+      <a href="https://github.com/im776/ruchengos">ruchengos</a>
+      <a href="https://github.com/im776/rucheng">Rucheng agent</a>
+      <a href="https://github.com/im776/ruchengos/blob/main/README.en.md">README</a>
+      <a href="https://github.com/im776/ruchengos/blob/main/NOTICE">NOTICE</a>
+      <span class="sp"></span>
+      <a href="index.html">中文</a>
+    </div>
+    <p style="margin:14px 0 0; font-size:13px; color:#7b8db1">
+      Everything written for this project is MIT licensed; <code style="color:#9db2d8">branding/fluent*</code> derives from Fluent-kde (Vince Liuice) and is distributed under GPLv3. See NOTICE.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
