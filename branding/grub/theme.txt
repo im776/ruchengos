@@ -1,0 +1,39 @@
+# Rucheng OS GRUB theme (v3.1)
+
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#050b1c"
+terminal-font: "DejaVu Sans Regular 20"
+terminal-left: "8%"
+terminal-top: "30%"
+terminal-width: "68%"
+terminal-height: "46%"
+terminal-border: "0"
+
++ label {
+    left = 8%
+    top = 22%
+    width = 70%
+    height = 8%
+    text = "RUCHENG OS 1.0"
+    align = "left"
+    font = "DejaVu Sans Bold 36"
+    color = "#ffffff"
+}
+
++ boot_menu {
+    left = 8%
+    top = 34%
+    width = 62%
+    height = 44%
+    item_font = "DejaVu Sans Regular 20"
+    item_color = "#c3d2ef"
+    selected_item_color = "#ffffff"
+    item_height = 40
+    item_padding = 14
+    item_spacing = 8
+    icon_width = 0
+    icon_height = 0
+    selected_item_pixmap_style = "select_*.png"
+    scrollbar = false
+}

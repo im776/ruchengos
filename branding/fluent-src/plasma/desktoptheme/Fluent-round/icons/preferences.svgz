@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="svg"
+   version="1.1"
+   viewBox="0 0 22 22"
+   sodipodi:docname="preferences.svgz"
+   inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     id="namedview40"
+     showgrid="true"
+     inkscape:zoom="2.0289144"
+     inkscape:cx="-104.98225"
+     inkscape:cy="5.9144931"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg"
+     inkscape:document-rotation="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:snap-smooth-nodes="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4298" />
+  </sodipodi:namedview>
+  <defs
+     id="defs81">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text {
+            color:#232629;
+        }
+        .ColorScheme-Highlight {
+          color:#3daee9;
+        }
+        .ColorScheme-Background {
+            color:#eff0f1;
+        }
+        .ColorScheme-ViewBackground {
+            color:#fcfcfc;
+        }
+        .ColorScheme-ButtonFocus {
+            color:#3daee9;
+        }
+        .ColorScheme-PositiveText {
+            color:#27ae60;
+        }
+        .ColorScheme-NeutralText {
+            color:#f67400;
+        }
+        .ColorScheme-NegativeText {
+            color:#da4453;
+        }</style>
+  </defs>
+  <g
+     id="22-22-preferences-system-bluetooth"
+     transform="translate(-22,94)">
+    <rect
+       id="rect4645"
+       x="66"
+       width="22"
+       height="22"
+       fill="none" />
+    <path
+       id="rect4163-9"
+       class="ColorScheme-Text"
+       d="m76.998047 3v7.041013l-3.292969-3.2929692-2e-3 0.00195c-0.355749-0.3559538-0.996047-0.9960876-0.996047-0.9960876l-0.707031 0.7070313 4.544922 4.5410155-4.544922 4.541016 0.707031 0.707031s0.640351-0.640094 0.996094-0.996094h2e-3l3.294875-3.292968v7.039062h1l4-4-4-4 4-4-4-4zm1.001953 1.4160156 2.585938 2.5859375-2.585938 2.5859375zm0 8.0000004 2.585938 2.585937-2.585938 2.585938z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="22-22-preferences-system-bluetooth-activated"
+     transform="translate(0,94)">
+    <rect
+       id="rect4674"
+       x="66"
+       width="22"
+       height="22"
+       fill="none" />
+    <path
+       id="path4676"
+       class="ColorScheme-Text"
+       d="m76.998047 3v7.041013l-3.292969-3.2929692-2e-3 0.00195c-0.355749-0.3559538-0.996047-0.9960876-0.996047-0.9960876l-0.707031 0.7070313 4.544922 4.5410155-4.544922 4.541016 0.707031 0.707031s0.640351-0.640094 0.996094-0.996094h2e-3l3.294875-3.292968v7.039062h1l4-4-4-4 4-4-4-4h-1.001953zm1.001953 1.4160156 2.585938 2.5859375-2.585938 2.5859375v-5.171875zm-11 5.5839844a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm4 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm12 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm4 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm-9 2.416016 2.585938 2.585937-2.585938 2.585938v-5.171875z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="22-22-preferences-system-bluetooth-inactive"
+     transform="translate(-44,94)">
+    <rect
+       id="rect4162"
+       x="66"
+       width="22"
+       height="22"
+       fill="none" />
+    <path
+       id="path4164"
+       class="ColorScheme-Text"
+       d="m76.998047 3v7.041013l-3.292969-3.2929692-2e-3 0.00195c-0.355749-0.3559538-0.996047-0.9960876-0.996047-0.9960876l-0.707031 0.7070313 4.544922 4.5410155-4.544922 4.541016 0.707031 0.707031s0.640351-0.640094 0.996094-0.996094h2e-3l3.294875-3.292968v7.039062h1l4-4-4-4 4-4-4-4zm1.001953 1.4160156 2.585938 2.5859375-2.585938 2.5859375zm0 8.0000004 2.585938 2.585937-2.585938 2.585938z"
+       fill="currentColor"
+       opacity=".5" />
+  </g>
+  <g
+     id="preferences-system-bluetooth"
+     transform="translate(44,94)">
+    <rect
+       id="rect4168"
+       x="-5"
+       y="22"
+       width="32"
+       height="32"
+       fill="none" />
+    <path
+       id="rect4331"
+       class="ColorScheme-Text"
+       d="m 11,26 0,0.410156 0,10.587891 L 5.0019531,31 4.296875,31.705078 10.589844,38 4.296875,44.294922 5.0019531,45 11,39.001953 11,50 12,50 12.002,50 18,44.001953 18,44 18,43.998047 12.001953,38 18,32.001953 18,32 18,31.998047 12.001953,26 12,26 11,26 z M 12,27.410156 16.587891,32 12,36.589844 12,27.410156 z m 0,12 L 16.587891,44 12,48.589844 12,39.410156 z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="preferences-system-bluetooth-activated"
+     transform="translate(44,94)">
+    <rect
+       id="rect4422"
+       x="27"
+       y="22"
+       width="32"
+       height="32"
+       fill="none" />
+    <path
+       id="path4424"
+       class="ColorScheme-Text"
+       d="m43 26v10.998047l-5.998047-5.998047-0.705078 0.705078 6.292969 6.294922-6.292969 6.294922 0.705078 0.705078 5.998047-5.998047v10.998047h1.002l5.998-5.998047v-0.003906l-5.998047-5.998047 5.998047-5.998047v-0.003906l-5.998047-5.998047h-1.001953zm1 1.410156 4.587891 4.589844-4.587891 4.589844v-9.179688zm-14 9.589844a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm6 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm14 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm6 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm-12 2.410156 4.587891 4.589844-4.587891 4.589844v-9.179688z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="preferences-system-bluetooth-inactive"
+     transform="translate(44,94)">
+    <rect
+       id="rect4426"
+       x="-37"
+       y="22"
+       width="32"
+       height="32"
+       fill="none" />
+    <path
+       id="path4428"
+       class="ColorScheme-Text"
+       d="m-21 26v10.998047l-5.998047-5.998047-0.705078 0.705078 6.292969 6.294922-6.292969 6.294922 0.705078 0.705078 5.998047-5.998047v10.998047h1.002l5.998-5.998047v-4e-3l-5.998047-5.997953 5.998047-5.998047v-0.003953l-5.998047-5.998h-1.001953zm1 1.410156 4.587891 4.589844-4.587891 4.589844v-9.179688zm0 12 4.587891 4.589844-4.587891 4.589844v-9.179688z"
+       fill="currentColor"
+       opacity=".5" />
+  </g>
+  <g
+     id="preferences-system-bluetooth-battery"
+     transform="translate(44,126)">
+    <rect
+       id="rect4168-3"
+       x="-5"
+       y="22"
+       width="32"
+       height="32"
+       fill="none" />
+    <path
+       id="rect4331-5"
+       class="ColorScheme-Text"
+       d="m 11,26 v 0.410156 10.587891 L 5.0019531,31 4.296875,31.705078 10.589844,38 4.296875,44.294922 5.0019531,45 11,39.001953 V 50 h 1 0.002 L 18,44.001953 V 44 43.998 L 12.001953,38 18,32.001953 V 32 31.998 L 12.001953,26 H 12 Z M 12,27.410156 16.587891,32 12,36.589844 Z m 0,12 L 16.587891,44 12,48.589844 Z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="preferences-desktop-notification">
+    <rect
+       width="32"
+       height="32"
+       fill-opacity="0"
+       id="rect892"
+       x="46"
+       y="34"
+       style="stroke-width:1.45455" />
+    <path
+       id="rect4322"
+       d="M 53 40 C 51.338 40 50 41.338 50 43 L 50 56 C 50 57.662 51.338 59 53 59 L 59 59 L 62 62 L 65 59 L 71 59 C 72.662 59 74 57.662 74 56 L 74 43 C 74 41.338 72.662 40 71 40 L 53 40 z M 55.5 45 L 68.5 45 C 68.777 45 69 45.223 69 45.5 C 69 45.777 68.777 46 68.5 46 L 55.5 46 C 55.223 46 55 45.777 55 45.5 C 55 45.223 55.223 45 55.5 45 z M 55.5 49 L 68.5 49 C 68.777 49 69 49.223 69 49.5 C 69 49.777 68.777 50 68.5 50 L 55.5 50 C 55.223 50 55 49.777 55 49.5 C 55 49.223 55.223 49 55.5 49 z M 55.5 53 L 64.5 53 C 64.777 53 65 53.223 65 53.5 C 65 53.777 64.777 54 64.5 54 L 55.5 54 C 55.223 54 55 53.777 55 53.5 C 55 53.223 55.223 53 55.5 53 z "
+       class="ColorScheme-Text"
+       fill="currentColor" />
+    <circle
+       id="path903"
+       cx="73"
+       cy="41"
+       r="3"
+       class="ColorScheme-Highlight"
+       fill="currentColor" />
+  </g>
+  <g
+     id="preferences-desktop-display-randr">
+    <rect
+       id="rect3832-6"
+       x="26"
+       y="-10"
+       width="32"
+       height="32"
+       fill-opacity="0" />
+    <path
+       id="rect884"
+       d="m 31,-5 c -1.662,0 -3,1.338 -3,3 v 12 c 0,1.662 1.338,3 3,3 h 9 v 3 h -3.5 c -0.277,0 -0.5,0.223 -0.5,0.5 0,0.277 0.223,0.5 0.5,0.5 h 3.5 1 2 1 3.5 C 47.777,17 48,16.777 48,16.5 48,16.223 47.777,16 47.5,16 H 44 v -3 h 9 c 1.662,0 3,-1.338 3,-3 V -2 c 0,-1.662 -1.338,-3 -3,-3 z m 0,1 h 22 c 1.108,0 2,0.892 2,2 v 12 c 0,1.108 -0.892,2 -2,2 H 31 c -1.108,0 -2,-0.892 -2,-2 V -2 c 0,-1.108 0.892,-2 2,-2 z m 17.5,2 c -0.277,0 -0.5,0.223 -0.5,0.5 0,0.277 0.223,0.5 0.5,0.5 H 49 50.5 52 V 2 2.5 C 52,2.777 52.223,3 52.5,3 52.777,3 53,2.777 53,2.5 V 0.5 -1 c 0,-0.554 -0.446,-1 -1,-1 H 50.5 49 Z m -17,7 C 31.223,5 31,5.223 31,5.5 v 2 1.5 c 0,0.554 0.446,1 1,1 h 1.5 1.5 0.5 C 35.777,10 36,9.777 36,9.5 36,9.223 35.777,9 35.5,9 H 35 33.5 32 V 6 5.5 C 32,5.223 31.777,5 31.5,5 Z m 9.5,8 h 2 v 3 h -2 z"
+       class="ColorScheme-Text"
+       fill="currentColor" />
+  </g>
+  <g
+     id="22-22-preferences-desktop-display-randr">
+    <rect
+       id="rect3832"
+       x="0"
+       y="0"
+       width="22"
+       height="22"
+       fill-opacity="0" />
+    <path
+       id="rect2020"
+       d="M 3 3 C 1.892 3 1 3.892 1 5 L 1 14 C 1 15.108 1.892 16 3 16 L 9 16 L 9 18 L 6.4882812 18 C 6.2173149 18 6 18.223 6 18.5 C 6 18.777 6.2173149 19 6.4882812 19 L 9.4882812 19 L 9.5117188 19 L 12.478516 19 L 12.521484 19 L 15.511719 19 C 15.782685 19 16 18.777 16 18.5 C 16 18.223 15.782685 18 15.511719 18 L 13 18 L 13 16 L 19 16 C 20.108 16 21 15.108 21 14 L 21 5 C 21 3.892 20.108 3 19 3 L 3 3 z M 3 4 L 19 4 C 19.554 4 20 4.446 20 5 L 20 14 C 20 14.554 19.554 15 19 15 L 3 15 C 2.446 15 2 14.554 2 14 L 2 5 C 2 4.446 2.446 4 3 4 z M 15.5 5 C 15.223 5 15 5.223 15 5.5 C 15 5.777 15.223 6 15.5 6 L 18 6 L 18 8.5 C 18 8.777 18.223 9 18.5 9 C 18.777 9 19 8.777 19 8.5 L 19 5.5 C 19 5.223 18.777 5 18.5 5 L 15.5 5 z M 3.5 10 C 3.223 10 3 10.223 3 10.5 L 3 13.5 C 3 13.759687 3.1964783 13.972533 3.4492188 13.998047 C 3.4660681 13.999748 3.4826875 14 3.5 14 L 6.5 14 C 6.777 14 7 13.777 7 13.5 C 7 13.223 6.777 13 6.5 13 L 4 13 L 4 10.5 C 4 10.223 3.777 10 3.5 10 z M 10 16 L 12 16 L 12 18 L 10 18 L 10 16 z "
+       class="ColorScheme-Text"
+       fill="currentColor" />
+  </g>
+  <g
+     id="16-16-preferences-desktop-display-randr">
+    <rect
+       id="rect862"
+       x="-29"
+       y="3"
+       width="16"
+       height="16"
+       fill-opacity="0"
+       style="fill:none;fill-opacity:1;stroke-width:0.727273" />
+    <path
+       id="path2788"
+       d="m -27,4 c -1.108,0 -2,0.892 -2,2 v 8 c 0,1.108 0.892,2 2,2 h 4 v 2 h -2.511719 C -25.782685,18 -26,18.223 -26,18.5 c 0,0.277 0.217315,0.5 0.488281,0.5 h 3 0.02344 2.966797 0.04297 2.990235 C -16.217315,19 -16,18.777 -16,18.5 -16,18.223 -16.217315,18 -16.488281,18 H -19 v -2 h 4 c 1.108,0 2,-0.892 2,-2 V 6 c 0,-1.108 -0.892,-2 -2,-2 z m 0,1 h 12 c 0.554,0 1,0.446 1,1 v 8 c 0,0.554 -0.446,1 -1,1 h -12 c -0.554,0 -1,-0.446 -1,-1 V 6 c 0,-0.554 0.446,-1 1,-1 z m 8.5,1 c -0.277,0 -0.5,0.223 -0.5,0.5 0,0.277 0.223,0.5 0.5,0.5 h 2.5 v 2.5 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 v -3 C -15,6.223 -15.223,6 -15.5,6 Z m -8,4 c -0.277,0 -0.5,0.223 -0.5,0.5 v 3 c 0,0.259687 0.196478,0.472533 0.449219,0.498047 0.01685,0.0017 0.03347,0.002 0.05078,0.002 h 3 c 0.277,0 0.5,-0.223 0.5,-0.5 0,-0.277 -0.223,-0.5 -0.5,-0.5 H -26 v -2.5 c 0,-0.277 -0.223,-0.5 -0.5,-0.5 z m 4.5,6 h 2 v 2 h -2 z"
+       class="ColorScheme-Text"
+       fill="currentColor" />
+  </g>
+  <g
+     id="22-22-preferences-desktop-notification">
+    <path
+       d="M 4,38 H 26 V 60 H 4 Z"
+       fill="none"
+       id="path61" />
+    <path
+       id="rect3560"
+       d="m 9,42 c -1.108,0 -2,0.892 -2,2 v 9 c 0,1.108 0.892,2 2,2 h 3 l 3,3 3,-3 h 3 c 1.108,0 2,-0.892 2,-2 v -9 c 0,-1.108 -0.892,-2 -2,-2 z m 1.5,3 h 9 c 0.277,0 0.5,0.223 0.5,0.5 0,0.277 -0.223,0.5 -0.5,0.5 h -9 C 10.223,46 10,45.777 10,45.5 10,45.223 10.223,45 10.5,45 Z m 0,3 h 9 c 0.277,0 0.5,0.223 0.5,0.5 0,0.277 -0.223,0.5 -0.5,0.5 h -9 C 10.223,49 10,48.777 10,48.5 10,48.223 10.223,48 10.5,48 Z m 0,3 h 5 c 0.277,0 0.5,0.223 0.5,0.5 0,0.277 -0.223,0.5 -0.5,0.5 h -5 C 10.223,52 10,51.777 10,51.5 10,51.223 10.223,51 10.5,51 Z"
+       class="ColorScheme-Text"
+       fill="currentColor" />
+    <circle
+       cx="22.5"
+       cy="42.5"
+       r="2.5"
+       id="circle63"
+       class="ColorScheme-Highlight"
+       fill="currentColor" />
+  </g>
+</svg>

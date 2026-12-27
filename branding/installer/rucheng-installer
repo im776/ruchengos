@@ -1,0 +1,415 @@
+#!/usr/bin/env bash
+# 如承 OS 安装器：把当前 Live 环境里的系统整块装到硬盘 / U 盘（GPT + UEFI/BIOS 双启动）
+#
+# 流程：分区(GPT: ESP + bios_grub + ext4 root) → mkfs → unsquashfs 解包 squashfs
+#       → 补 /boot（squashfs 排除了 boot，内核/initrd 从 ISO 的 casper/ 拷并重建）
+#       → fstab(UUID) → chroot 里建用户 / 装 GRUB / update-grub → 卸载收尾
+#
+# 会被两个入口调用：
+#   1) 安装器 ISO 的默认启动项：内核参数 rucheng.install → systemd 单元在 tty1 起本脚本（文本 TUI）
+#   2) Live 桌面里「安装如承 OS」（Konsole 里跑）
+#
+# 界面语言自动选：有 $DISPLAY（Konsole 有中文字体）用中文；纯文本控制台用英文
+# —— 镜像里的 console-setup 是 Fixed 8x16，没有任何 CJK 字形，中文只会显示成方块。
+#
+# 用法：
+#   rucheng-installer                        交互式（whiptail TUI）
+#   rucheng-installer --list                 只列磁盘
+#   rucheng-installer --dry-run --disk /dev/sdb   只检查，一个字节都不写
+#   rucheng-installer --yes --disk /dev/sdb       无人值守（全默认值，不弹 TUI）
+#
+# ⚠ 写盘前有两道确认（选盘 + 手输 yes），选错盘会立刻清空整块盘。
+
+set -euo pipefail
+
+VERSION="1.0"
+USER_DEFAULT="rucheng"
+PASS_DEFAULT="rucheng"
+HOST_DEFAULT="rucheng-os"
+ESP_MIB=512        # EFI 系统分区
+BIOS_MIB=2         # bios_grub 分区（BIOS + GPT 启动必需）
+TARGET=/target
+TITLE="Rucheng OS $VERSION"
+
+DRY_RUN=0
+LIST_ONLY=0
+ASSUME_YES=0
+DISK_ARG=""
+
+# ---------- 界面语言 ----------
+# 有图形终端（Konsole）才用中文：文本控制台没有 CJK 字体
+if [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] && command -v whiptail >/dev/null 2>&1; then
+  LANG_ZH=1
+else
+  LANG_ZH=0
+fi
+# t <英文> <中文>
+t() { if [ "$LANG_ZH" = 1 ]; then printf '%s' "$2"; else printf '%s' "$1"; fi; }
+
+log()  { printf '==> %s\n' "$*"; }
+warn() { printf '[!] %s\n' "$*"; }
+
+die() {  # die <英文> [中文]
+  local m; m=$(t "$1" "${2:-$1}")
+  if [ "${INTERACTIVE:-0}" = 1 ] && command -v whiptail >/dev/null 2>&1; then
+    whiptail --title "$TITLE" --msgbox "$m" 12 74 || true
+  fi
+  printf '[x] %s\n' "$m" >&2
+  exit 1
+}
+
+usage() { sed -n '2,20p' "$0"; exit 0; }
+
+# ---------- 0. 参数 ----------
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --list) LIST_ONLY=1 ;;
+    --dry-run) DRY_RUN=1 ;;
+    --yes|-y) ASSUME_YES=1 ;;
+    --disk) shift; DISK_ARG="${1:-}" ;;
+    --disk=*) DISK_ARG="${1#*=}" ;;
+    -h|--help) usage ;;
+    -*) echo "unknown option: $1" >&2; exit 2 ;;
+    *) DISK_ARG="$1" ;;
+  esac
+  shift
+done
+
+list_disks() {
+  printf '%-14s %-8s %-8s %s\n' DEVICE SIZE TRAN MODEL
+  lsblk -dno NAME,SIZE,TYPE,TRAN,MODEL | awk '$3=="disk" {
+      printf "%-14s %-8s %-8s %s\n", "/dev/"$1, $2, $4, substr($0, index($0,$5))
+  }'
+}
+
+if [ "$LIST_ONLY" = 1 ]; then list_disks; exit 0; fi
+
+INTERACTIVE=0
+[ "$ASSUME_YES" = 1 ] || INTERACTIVE=1
+
+# whiptail 的封装：结果走 stdout，界面走 stderr
+wt_msg()  { whiptail --title "$TITLE" --msgbox "$1" "${2:-14}" 74; }
+wt_yes()  { whiptail --title "$TITLE" --yesno "$1" "${2:-14}" 74; }
+wt_info() { whiptail --title "$TITLE" --infobox "$1" 7 74; }
+wt_in()   { whiptail --title "$TITLE" --inputbox "$1" 10 74 "${2:-}" 3>&1 1>&2 2>&3; }
+wt_pass() { whiptail --title "$TITLE" --passwordbox "$1" 10 74 3>&1 1>&2 2>&3; }
+
+# ---------- 1. root ----------
+[ "$(id -u)" = 0 ] || die "Must run as root: sudo $0" "需要 root：sudo $0"
+
+# ---------- 2. 依赖 ----------
+need_pkgs=()
+check_tool() { command -v "$1" >/dev/null 2>&1 || need_pkgs+=("$2"); }
+check_tool unsquashfs squashfs-tools
+check_tool grub-install grub2-common
+check_tool lsblk util-linux
+check_tool parted parted
+check_tool mkfs.ext4 e2fsprogs
+check_tool mkfs.vfat dosfstools
+[ "$INTERACTIVE" = 1 ] && check_tool whiptail whiptail
+if [ -d /sys/firmware/efi ]; then
+  check_tool efibootmgr efibootmgr
+  [ -d /usr/lib/grub/x86_64-efi ] || need_pkgs+=(grub-efi-amd64-bin)
+else
+  [ -d /usr/lib/grub/i386-pc ] || need_pkgs+=(grub-pc-bin)
+fi
+
+if [ "${#need_pkgs[@]}" -gt 0 ]; then
+  mapfile -t need_pkgs < <(printf '%s\n' "${need_pkgs[@]}" | sort -u)
+  log "missing packages: ${need_pkgs[*]}"
+  [ "$DRY_RUN" = 1 ] && warn "dry-run: skip apt" || {
+    apt-get update -qq || die "apt-get update failed (no network?)" "apt-get update 失败（没联网？）"
+    DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends "${need_pkgs[@]}" \
+      || die "failed to install: ${need_pkgs[*]}" "装包失败：${need_pkgs[*]}"
+  }
+fi
+
+# ---------- 3. 找 ISO（squashfs + 内核 + GRUB 主题都从它拷） ----------
+find_iso_mnt() {
+  local mnt cand
+  for mnt in /cdrom /run/casper/cdrom /isodevice; do
+    [ -f "$mnt/casper/filesystem.squashfs" ] && { printf '%s' "$mnt"; return 0; }
+  done
+  while read -r mnt; do
+    [ -f "$mnt/casper/filesystem.squashfs" ] && { printf '%s' "$mnt"; return 0; }
+  done < <(findmnt -lno TARGET -t iso9660 2>/dev/null)
+  cand=$(find / -maxdepth 5 -name filesystem.squashfs -type f 2>/dev/null | head -1) || true
+  [ -n "${cand:-}" ] && { printf '%s' "$(dirname "$(dirname "$cand")")"; return 0; }
+  return 1
+}
+
+ISO_MNT=$(find_iso_mnt) || die "No casper/filesystem.squashfs found — run inside the Live session" \
+                            "找不到 casper/filesystem.squashfs —— 必须在 Live 会话里运行"
+SQUASH="$ISO_MNT/casper/filesystem.squashfs"
+ISO_KERNEL="$ISO_MNT/casper/vmlinuz"
+ISO_INITRD="$ISO_MNT/casper/initrd.img"
+ISO_THEME="$ISO_MNT/boot/grub/themes/rucheng"
+log "live media: $ISO_MNT"
+log "squashfs:   $SQUASH ($(du -h "$SQUASH" | cut -f1))"
+
+# ---------- 4. 选盘 ----------
+if [ -n "$DISK_ARG" ]; then
+  DISK="$DISK_ARG"
+else
+  list_disks
+  echo
+  if [ "$INTERACTIVE" = 0 ]; then
+    die "No disk given (use --disk /dev/sdX)" "没指定磁盘（用 --disk /dev/sdX）"
+  fi
+  menu_args=()
+  while read -r dev size trans model; do
+    [ -n "$dev" ] || continue
+    menu_args+=("$dev" "$size  $trans  $model")
+  done < <(lsblk -dno NAME,SIZE,TYPE,TRAN,MODEL | awk '$3=="disk" {
+      printf "/dev/%s %s %s %s\n", $1, $2, $4, substr($0, index($0,$5))
+  }')
+  [ "${#menu_args[@]}" -gt 0 ] || die "No disks found" "没找到任何磁盘"
+  DISK=$(whiptail --title "$TITLE" --menu \
+    "$(t 'Pick the disk to install to. THE WHOLE DISK WILL BE ERASED.' '选择要安装到的磁盘 —— 整块盘会被清空')" \
+    22 74 10 "${menu_args[@]}" 3>&1 1>&2 2>&3) \
+    || die "Cancelled." "已取消。"
+fi
+[ -b "$DISK" ] || die "Not a block device: $DISK" "不是块设备：$DISK"
+[ "$(lsblk -dno TYPE "$DISK")" = "disk" ] || \
+  die "$DISK is not a whole disk (pick the disk, not a partition)" \
+      "$DISK 不是整块磁盘（要装到整块盘，不是分区）"
+
+# 别把 Live 介质自己给装了
+ISO_SRC=$(findmnt -no SOURCE "$ISO_MNT" 2>/dev/null || true)
+if [ -n "$ISO_SRC" ]; then
+  ISO_PARENT=$(lsblk -no PKNAME "$ISO_SRC" 2>/dev/null | head -1 || true)
+  [ -n "$ISO_PARENT" ] && [ "/dev/$ISO_PARENT" = "$DISK" ] && \
+    die "$DISK holds the live media — pick another disk" "$DISK 就是当前 Live 介质所在盘，换一块"
+fi
+
+ESP_END=$((1 + ESP_MIB))
+BG_START=$ESP_END
+BG_END=$((BG_START + BIOS_MIB))
+part_dev() { case "$1" in *[0-9]) printf '%sp%s' "$1" "$2" ;; *) printf '%s%s' "$1" "$2" ;; esac; }
+ESP_DEV=$(part_dev "$DISK" 1)
+ROOT_DEV=$(part_dev "$DISK" 3)
+
+# ---------- 5. 意图确认 ----------
+LAYOUT="$(lsblk -o NAME,SIZE,FSTYPE,LABEL,MOUNTPOINT "$DISK")"
+log "target: $DISK"
+printf '%s\n' "$LAYOUT" | sed 's/^/    /'
+
+if [ "$DRY_RUN" = 1 ]; then
+  log "dry-run: nothing was written."
+  exit 0
+fi
+if [ "$INTERACTIVE" = 1 ]; then
+  wt_yes "$(t "About to ERASE the whole disk:
+$DISK
+
+$LAYOUT
+
+Continue?" "即将【清空】整块盘：
+$DISK
+
+$LAYOUT
+
+继续？")" 20 || die "Cancelled." "已取消。"
+  ans=$(wt_in "$(t "Type YES to confirm erasing $DISK" "输入 YES 确认清空 $DISK")" "") || die "Cancelled." "已取消。"
+  [ "$ans" = "YES" ] || die "Confirmation mismatch — nothing was written." "输入不匹配，什么都没写。"
+fi
+
+# ---------- 6. 用户 / 主机名 / 自动登录 ----------
+if [ "$ASSUME_YES" = 1 ]; then
+  U_NAME="$USER_DEFAULT"; U_PASS="$PASS_DEFAULT"; H_NAME="$HOST_DEFAULT"; AUTOLOGIN=1
+else
+  U_NAME=$(wt_in "$(t "Username" "用户名")" "$USER_DEFAULT") || die "Cancelled." "已取消。"
+  U_NAME=${U_NAME:-$USER_DEFAULT}
+  U_PASS=$(wt_pass "$(t "Password for $U_NAME" "$U_NAME 的密码")") || die "Cancelled." "已取消。"
+  U_PASS=${U_PASS:-$PASS_DEFAULT}
+  H_NAME=$(wt_in "$(t "Hostname" "主机名")" "$HOST_DEFAULT") || die "Cancelled." "已取消。"
+  H_NAME=${H_NAME:-$HOST_DEFAULT}
+  if wt_yes "$(t "Log in automatically at boot?" "开机自动登录到桌面？")" 10; then AUTOLOGIN=1; else AUTOLOGIN=0; fi
+fi
+
+phase() {  # phase <英文> <中文>
+  local m; m=$(t "$1" "$2")
+  { [ "$INTERACTIVE" = 1 ] && command -v whiptail >/dev/null 2>&1 && wt_info "$m" ; } || true
+  log "$m"
+}
+
+# ---------- 7. 分区 + 格式化 ----------
+phase "Partitioning $DISK..." "正在分区 $DISK…"
+umount -R "$TARGET" 2>/dev/null || true
+swapoff -a 2>/dev/null || true
+for p in "$DISK"?*; do umount "$p" 2>/dev/null || true; done
+
+parted -s "$DISK" mklabel gpt
+parted -s "$DISK" mkpart ESP fat32 1MiB "${ESP_END}MiB"
+parted -s "$DISK" set 1 esp on
+parted -s "$DISK" mkpart bios_grub "${BG_START}MiB" "${BG_END}MiB"
+parted -s "$DISK" set 2 bios_grub on
+parted -s "$DISK" mkpart root ext4 "${BG_END}MiB" 100%
+partprobe "$DISK" 2>/dev/null || true
+udevadm settle || true
+[ -b "$ESP_DEV" ] && [ -b "$ROOT_DEV" ] || die "Partitions did not appear ($ESP_DEV / $ROOT_DEV)" \
+                                              "分区没生成（$ESP_DEV / $ROOT_DEV 不存在）"
+
+phase "Formatting..." "正在格式化…"
+mkfs.vfat -F32 -n RUCHENG_ESP "$ESP_DEV" >/dev/null
+mkfs.ext4 -F -q -L RUCHENG_ROOT -m 1 "$ROOT_DEV"
+
+# ---------- 8. 解包 ----------
+mkdir -p "$TARGET"
+mount "$ROOT_DEV" "$TARGET"
+mkdir -p "$TARGET/boot/efi"
+mount "$ESP_DEV" "$TARGET/boot/efi"
+
+phase "Extracting the system (a few minutes)..." "正在解包系统（大概几分钟）…"
+unsquashfs -f -d "$TARGET" "$SQUASH" >/tmp/rucheng-install-unsquashfs.log 2>&1 \
+  || die "unsquashfs failed — see /tmp/rucheng-install-unsquashfs.log" \
+         "unsquashfs 失败，见 /tmp/rucheng-install-unsquashfs.log"
+
+# ---------- 9. 补 /boot（squashfs 里排除了 boot） ----------
+KVER=$(ls "$TARGET/lib/modules" 2>/dev/null | sort -V | tail -1 || true)
+[ -n "$KVER" ] || KVER=$(uname -r)
+log "kernel: $KVER"
+mkdir -p "$TARGET/boot"
+[ -f "$ISO_KERNEL" ] && cp -a "$ISO_KERNEL" "$TARGET/boot/vmlinuz-$KVER"
+[ -f "$ISO_INITRD" ] && cp -a "$ISO_INITRD" "$TARGET/boot/initrd.img-$KVER"
+
+# ---------- 10. fstab ----------
+ROOT_UUID=$(blkid -s UUID -o value "$ROOT_DEV")
+ESP_UUID=$(blkid -s UUID -o value "$ESP_DEV")
+[ -n "$ROOT_UUID" ] || die "Cannot read root UUID" "读不到 root 分区 UUID"
+cat > "$TARGET/etc/fstab" <<EOF
+# 如承 OS（rucheng-installer 生成）
+UUID=$ROOT_UUID /        ext4  errors=remount-ro 0 1
+UUID=$ESP_UUID /boot/efi vfat  umask=0077        0 1
+EOF
+
+# ---------- 11. chroot ----------
+for d in dev dev/pts proc sys run; do
+  mkdir -p "$TARGET/$d"
+  mountpoint -q "$TARGET/$d" || mount --bind "/$d" "$TARGET/$d"
+done
+mount -t efivarfs efivarfs "$TARGET/sys/firmware/efi/efivars" 2>/dev/null || true
+cp -f /etc/resolv.conf "$TARGET/etc/resolv.conf" 2>/dev/null || true
+
+in_target() {
+  chroot "$TARGET" /usr/bin/env -i \
+    HOME=/root TERM=xterm PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+    DEBIAN_FRONTEND=noninteractive LC_ALL=C "$@"
+}
+
+# ---------- 12. 用户 / 主机名 / 自动登录 ----------
+phase "Configuring user and host..." "正在建用户、配主机名…"
+in_target useradd -m -s /bin/bash -c "Rucheng" "$U_NAME" 2>/dev/null || true
+echo "$U_NAME:$U_PASS" | in_target chpasswd
+for g in sudo adm dialout cdrom audio video plugdev netdev lp; do
+  in_target usermod -aG "$g" "$U_NAME" 2>/dev/null || true
+done
+printf '%s\n' "$H_NAME" > "$TARGET/etc/hostname"
+cat > "$TARGET/etc/hosts" <<EOF
+127.0.0.1	localhost
+127.0.1.1	$H_NAME
+::1		localhost ip6-localhost ip6-loopback
+EOF
+
+# SDDM 配置：关掉自动登录时只去掉 [Autologin] 段，主题和开关机命令照旧留着
+SDDM_CONF="$TARGET/etc/sddm.conf.d/10-rucheng.conf"
+mkdir -p "$(dirname "$SDDM_CONF")"
+{
+  if [ "$AUTOLOGIN" = 1 ]; then
+    printf '[Autologin]\nUser=%s\nSession=plasma\nRelogin=false\n\n' "$U_NAME"
+  fi
+  cat <<'EOF'
+[Theme]
+Current=rucheng
+
+[General]
+HaltCommand=/usr/bin/systemctl poweroff
+RebootCommand=/usr/bin/systemctl reboot
+EOF
+} > "$SDDM_CONF"
+
+# ---------- 13. GRUB ----------
+phase "Installing the bootloader..." "正在装 GRUB…"
+if [ -d "$ISO_THEME" ]; then
+  mkdir -p "$TARGET/boot/grub/themes"
+  cp -a "$ISO_THEME" "$TARGET/boot/grub/themes/rucheng"
+fi
+mkdir -p "$TARGET/boot/grub/fonts"
+for f in "$TARGET/boot/grub/themes/rucheng"/fonts/*.pf2; do
+  [ -f "$f" ] && cp -f "$f" "$TARGET/boot/grub/fonts/"
+done
+
+# grub-mkconfig 不认我们主题里的字体名，也不会发 background_image，
+# 而且这些必须在 00_header 的 terminal_output gfxterm 之后 —— 所以用 40_
+mkdir -p "$TARGET/etc/grub.d"
+cat > "$TARGET/etc/grub.d/40_rucheng_theme" <<'EOF'
+#!/bin/sh
+set -e
+for f in small item item-big title; do
+  [ -f "/boot/grub/fonts/$f.pf2" ] && echo "loadfont (\$root)/boot/grub/fonts/$f.pf2"
+done
+if [ -f /boot/grub/themes/rucheng/idle.png ]; then
+  echo "insmod gfxterm_background"
+  echo "background_image (\$root)/boot/grub/themes/rucheng/idle.png"
+fi
+EOF
+chmod 755 "$TARGET/etc/grub.d/40_rucheng_theme"
+
+cat > "$TARGET/etc/default/grub" <<EOF
+# 如承 OS（rucheng-installer 生成）
+GRUB_DEFAULT=0
+GRUB_TIMEOUT=3
+GRUB_TIMEOUT_STYLE=hidden
+GRUB_DISTRIBUTOR="Rucheng OS"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash vt.global_cursor_default=0 noprompt"
+GRUB_CMDLINE_LINUX=""
+$( [ -f "$TARGET/boot/grub/themes/rucheng/theme.txt" ] && echo 'GRUB_THEME="/boot/grub/themes/rucheng/theme.txt"' )
+GRUB_GFXMODE=1280x800x32,1280x800,1024x768x32,1024x768,auto
+GRUB_GFXPAYLOAD_LINUX=keep
+GRUB_DISABLE_OS_PROBER=true
+EOF
+
+if [ -d /sys/firmware/efi ]; then
+  log "UEFI grub-install"
+  in_target grub-install --target=x86_64-efi --efi-directory=/boot/efi \
+    --bootloader-id=RUCHENG --recheck \
+    || warn "UEFI grub-install failed (efivars read-only?) — trying BIOS fallback"
+  # 兜底：写到可移动路径，NVRAM 写不进去也能从这块盘启动
+  if [ -f "$TARGET/boot/efi/EFI/RUCHENG/grubx64.efi" ]; then
+    mkdir -p "$TARGET/boot/efi/EFI/BOOT"
+    cp -f "$TARGET/boot/efi/EFI/RUCHENG/grubx64.efi" "$TARGET/boot/efi/EFI/BOOT/BOOTX64.EFI"
+    cp -f "$TARGET/boot/efi/EFI/RUCHENG/grub.cfg" "$TARGET/boot/efi/EFI/BOOT/grub.cfg" 2>/dev/null || true
+  fi
+fi
+log "BIOS grub-install (fallback)"
+in_target grub-install --target=i386-pc --recheck "$DISK" \
+  || warn "BIOS grub-install failed (no bios_grub partition?)"
+
+phase "Generating grub.cfg..." "正在生成 grub.cfg…"
+in_target update-grub || die "update-grub failed" "update-grub 失败"
+
+# ---------- 14. 收尾 ----------
+sync
+umount -R "$TARGET/boot/efi" 2>/dev/null || true
+umount -R "$TARGET" 2>/dev/null || true
+
+SUMMARY="$(t "Done. Rucheng OS $VERSION is installed on $DISK
+  root : $ROOT_DEV (UUID $ROOT_UUID)
+  ESP  : $ESP_DEV
+  user : $U_NAME / $U_PASS$([ "$AUTOLOGIN" = 1 ] && echo ' (auto login)')
+
+Remove the install media, then reboot." "装好了。如承 OS $VERSION 已装到 $DISK
+  root : $ROOT_DEV（UUID $ROOT_UUID）
+  ESP  : $ESP_DEV
+  用户 : $U_NAME / $U_PASS$([ "$AUTOLOGIN" = 1 ] && echo '（自动登录）')
+
+拔掉安装介质后重启。")"
+printf '\n%s\n' "$SUMMARY"
+
+if [ "$INTERACTIVE" = 1 ] && command -v whiptail >/dev/null 2>&1; then
+  if wt_yes "$SUMMARY
+
+$(t 'Reboot now?' '现在重启？')" 18; then
+    reboot
+  fi
+fi

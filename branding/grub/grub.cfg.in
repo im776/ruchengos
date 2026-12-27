@@ -1,0 +1,62 @@
+# 如承 OS 1.0 —— GRUB 菜单（模板，build-iso.sh 会复制成 iso/boot/grub/grub.cfg）
+#
+# 默认**不显示菜单**：timeout_style=hidden，开机 3 秒内按任意键才弹出下面这些条目，
+# 不按就直接进第一项。隐藏期间屏幕铺 idle.png（hero 壁纸 + 「按任意键选择启动模式」），
+# 否则 gfxterm 只有纯黑底，用户不知道按了有菜单。
+#
+# 注意：GRUB 里没有中文字体（themes/rucheng 用 DejaVu，无 CJK 字形），
+#       菜单条目文字必须写英文；中文提示是烘焙进 idle.png 的（PNG 没有字形限制）。
+#
+# 关键内核参数：
+#   boot=casper    casper live 启动（必须）
+#   persistent     casper 找卷标为 casper-rw / writable 的 ext4 分区或镜像做持久化
+#   nopersistent   明确不持久化（casper 会把日志/崩溃转储自动挂到 casper-rw，
+#                  只有 nopersistent 能彻底关掉，单纯不写 persistent 是不够的）
+#   nomodeset      安全图形模式（关 KMS，显卡驱动跑不起来时用）
+#   locale=        live 会话语言（casper 支持，对应 /etc/default/locale）
+#   text           不开 Plymouth / 图形登录，配合 systemd.unit 进文本救援
+#   noprompt       关机/重启时不再卡「Please remove the installation medium…」
+
+set default=0
+set timeout=3
+set timeout_style=hidden
+
+insmod all_video
+insmod gfxterm
+insmod png
+insmod gfxterm_background
+set gfxmode=1280x800x32,1280x800,1024x768x32,1024x768,auto
+set gfxpayload=keep
+terminal_output gfxterm
+background_image ($root)/boot/grub/themes/rucheng/idle.png
+
+loadfont ($root)/boot/grub/fonts/small.pf2
+loadfont ($root)/boot/grub/fonts/item.pf2
+loadfont ($root)/boot/grub/fonts/item-big.pf2
+loadfont ($root)/boot/grub/fonts/title.pf2
+set theme=($root)/boot/grub/themes/rucheng/theme.txt
+export theme
+
+menuentry "Rucheng OS 1.0" {
+    linux /casper/vmlinuz boot=casper quiet splash vt.global_cursor_default=0 persistent noprompt locale=zh_CN.UTF-8
+    initrd /casper/initrd.img
+}
+menuentry "Session only — no save" {
+    linux /casper/vmlinuz boot=casper quiet splash vt.global_cursor_default=0 nopersistent noprompt locale=zh_CN.UTF-8
+    initrd /casper/initrd.img
+}
+menuentry "Safe graphics" {
+    linux /casper/vmlinuz boot=casper nomodeset quiet splash vt.global_cursor_default=0 persistent noprompt locale=zh_CN.UTF-8
+    initrd /casper/initrd.img
+}
+menuentry "English interface" {
+    linux /casper/vmlinuz boot=casper quiet splash vt.global_cursor_default=0 persistent noprompt locale=en_US.UTF-8
+    initrd /casper/initrd.img
+}
+menuentry "Rescue — text mode" {
+    linux /casper/vmlinuz boot=casper nopersistent noprompt text systemd.unit=multi-user.target locale=zh_CN.UTF-8
+    initrd /casper/initrd.img
+}
+menuentry "Power off" {
+    halt
+}

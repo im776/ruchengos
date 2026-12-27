@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   width="32"
+   height="32"
+   version="1.1"
+   viewBox="0 0 32 32"
+   id="svg89">
+  <metadata
+     id="metadata93">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs5">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text {
+        color:#31363b;
+      }
+      .ColorScheme-Background {
+        color:#eff0f1;
+      }
+      .ColorScheme-Highlight {
+        color:#3daee9;
+      }
+      .ColorScheme-ViewText {
+        color:#31363b;
+      }
+      .ColorScheme-ViewBackground {
+        color:#fcfcfc;
+      }
+      .ColorScheme-ViewHover {
+        color:#93cee9;
+      }
+      .ColorScheme-ViewFocus{
+        color:#3daee9;
+      }
+      .ColorScheme-ButtonText {
+        color:#31363b;
+      }
+      .ColorScheme-ButtonBackground {
+        color:#eff0f1;
+      }
+      .ColorScheme-ButtonHover {
+        color:#93cee9;
+      }
+      .ColorScheme-ButtonFocus{
+        color:#3daee9;
+      }
+      .ColorScheme-NegativeText {
+        color:#da4453;
+      }</style>
+    <style
+       type="text/css"
+       id="style3" />
+  </defs>
+  <g
+     id="touchpad_enabled">
+    <path
+       d="m0 0v32h32v-32z"
+       fill="none"
+       id="path7" />
+    <g
+       fill="currentColor"
+       class="ColorScheme-Text"
+       id="g23">
+      <g
+         transform="translate(-44,1)"
+         id="g19">
+        <path
+           d="m74 17h-1v6c0 2.216-1.784 4-4 4h-3c-2.216 0-4-1.784-4-4v-6h-1v6c0 2.77 2.23 5 5 5h3c2.77 0 5-2.23 5-5z"
+           id="path9" />
+        <path
+           d="m64.5 9c-0.831 0-1.5 0.669-1.5 1.5v6.5h1v-7h1v7h1v-6.5c0-0.831-0.669-1.5-1.5-1.5z"
+           id="path11" />
+        <rect
+           x="61"
+           y="16"
+           width="3"
+           height="1"
+           ry="0"
+           id="rect13" />
+        <rect
+           x="63"
+           y="17"
+           width="1"
+           height="4"
+           ry="0"
+           id="rect15" />
+        <rect
+           x="65"
+           y="16"
+           width="9"
+           height="1"
+           ry="0"
+           id="rect17" />
+      </g>
+      <path
+         d="m4 5c-0.554 0-1 0.446-1 1v16c0 0.554 0.446 1 1 1h13v-1h-13v-16h22v11h1v-11c0-0.554-0.446-1-1-1z"
+         id="path21" />
+    </g>
+  </g>
+  <g
+     id="22-22-touchpad_enabled">
+    <path
+       d="m-22 10v22h22v-22z"
+       fill="none"
+       id="path26" />
+    <g
+       transform="translate(32,27)"
+       fill="currentColor"
+       class="ColorScheme-Text"
+       id="g40">
+      <path
+         d="m-51-14c-0.554 0-1 0.446-1 1v10c0 0.554 0.446 1 1 1h7v-1h-7v-10h14v7h1v-7c0-0.554-0.446-1-1-1z"
+         id="path28" />
+      <path
+         d="m-44-5v3c0 2.216 1.784 4 4 4h2c2.216 0 4-1.784 4-4v-3h-1v3c0 1.662-1.338 3-3 3h-2c-1.662 0-3-1.338-3-3v-3z"
+         id="path30" />
+      <path
+         d="m-40.5-11c-0.831 0-1.5 0.669-1.5 1.5v4.5h1v-5h1v5h1v-4.5c0-0.831-0.669-1.5-1.5-1.5z"
+         id="path32" />
+      <rect
+         x="-44"
+         y="-6"
+         width="2"
+         height="1"
+         ry="0"
+         id="rect34" />
+      <rect
+         x="-42"
+         y="-5"
+         width="1"
+         height="2"
+         ry="0"
+         id="rect36" />
+      <rect
+         x="-39"
+         y="-6"
+         width="5"
+         height="1"
+         ry="0"
+         id="rect38" />
+    </g>
+  </g>
+  <g
+     id="touchpad_disabled"
+     transform="translate(0,33)">
+    <path
+       class="ColorScheme-NegativeText"
+       d="M 7,-55.293 10.293,-52 7,-48.707 C 7.013,-48.682 7.707,-48 7.707,-48 L 11,-51.293 14.293,-48 15,-48.707 11.707,-52 15,-55.293 14.293,-56 11,-52.707 7.707,-56 Z"
+       fill="#ff3232"
+       id="path43" />
+    <path
+       d="m0-65v32h32v-32z"
+       fill="none"
+       id="path45" />
+    <g
+       transform="translate(0,-65)"
+       fill="currentColor"
+       class="ColorScheme-Text"
+       id="g61">
+      <g
+         transform="translate(-44,1)"
+         id="g57">
+        <path
+           d="m74 17h-1v6c0 2.216-1.784 4-4 4h-3c-2.216 0-4-1.784-4-4v-6h-1v6c0 2.77 2.23 5 5 5h3c2.77 0 5-2.23 5-5z"
+           opacity=".5"
+           id="path47" />
+        <path
+           d="m64.5 9c-0.831 0-1.5 0.669-1.5 1.5v6.5h1v-7h1v7h1v-6.5c0-0.831-0.669-1.5-1.5-1.5z"
+           opacity=".5"
+           id="path49" />
+        <rect
+           x="61"
+           y="16"
+           width="2"
+           height="1"
+           ry="0"
+           opacity=".5"
+           id="rect51" />
+        <rect
+           x="63"
+           y="17"
+           width="1"
+           height="4"
+           ry="0"
+           opacity=".5"
+           id="rect53" />
+        <rect
+           x="66"
+           y="16"
+           width="8"
+           height="1"
+           ry="0"
+           opacity=".5"
+           id="rect55" />
+      </g>
+      <path
+         d="m4 5c-0.554 0-1 0.446-1 1v16c0 0.554 0.446 1 1 1h13v-1h-13v-16h22v11h1v-11c0-0.554-0.446-1-1-1z"
+         opacity=".5"
+         id="path59" />
+    </g>
+  </g>
+  <g
+     id="22-22-touchpad_disabled"
+     transform="translate(0,33)">
+    <g
+       transform="translate(0,-65)"
+       id="g80">
+      <path
+         d="m-22 10v22h22v-22z"
+         fill="none"
+         id="path64" />
+      <g
+         transform="translate(32,27)"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         id="g78">
+        <path
+           d="m-51-14c-0.554 0-1 0.446-1 1v10c0 0.554 0.446 1 1 1h7v-1h-7v-10h14v7h1v-7c0-0.554-0.446-1-1-1z"
+           opacity=".5"
+           id="path66" />
+        <path
+           d="m-44-5v3c0 2.216 1.784 4 4 4h2c2.216 0 4-1.784 4-4v-3h-1v3c0 1.662-1.338 3-3 3h-2c-1.662 0-3-1.338-3-3v-3z"
+           opacity=".5"
+           id="path68" />
+        <path
+           d="m-40.5-11c-0.831 0-1.5 0.669-1.5 1.5v4.5h1v-5h1v5h1v-4.5c0-0.831-0.669-1.5-1.5-1.5z"
+           opacity=".5"
+           id="path70" />
+        <rect
+           x="-44"
+           y="-6"
+           width="2"
+           height="1"
+           ry="0"
+           opacity=".5"
+           id="rect72" />
+        <rect
+           x="-42"
+           y="-5"
+           width="1"
+           height="2"
+           ry="0"
+           opacity=".5"
+           id="rect74" />
+        <rect
+           x="-39"
+           y="-6"
+           width="5"
+           height="1"
+           ry="0"
+           opacity=".5"
+           id="rect76" />
+      </g>
+    </g>
+    <g
+       transform="translate(-1.0503)"
+       fill="#ff3232"
+       id="g86">
+      <rect
+         transform="rotate(45)"
+         x="-46.836"
+         y="-23.875"
+         width="6.0609"
+         height="1.0102"
+         ry="0"
+         id="rect82" />
+      <rect
+         transform="matrix(-.70711 .70711 .70711 .70711 0 0)"
+         x="-26.401"
+         y="-44.31"
+         width="6.0609"
+         height="1.0102"
+         ry="0"
+         id="rect84" />
+    </g>
+  </g>
+</svg>

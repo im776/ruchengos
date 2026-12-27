@@ -1,0 +1,34 @@
+[Unit]
+Description=Rucheng OS Installer (tty1)
+Documentation=file:///usr/share/doc/rucheng/README.md
+# 只有内核参数里带 rucheng.install 才真的跑 —— 安装器 ISO 的默认启动项带这个参数。
+# 装好的系统里这个单元也是 enable 状态，但没有该参数，所以永远不会自己跑起来。
+#
+# ⚠ 千万别在这里写 Conflicts=display-manager.service / getty@tty1.service：
+#   Conflicts= 是事务层处理的，不受 Condition 约束。本单元是 enable 的，于是**每次普通
+#   Live 启动**（条件不满足、安装器根本没跑）systemd 照样会去 stop 冲突单元 —— 把 sddm
+#   和 getty@tty1 一起干掉，桌面起不来、tty1 连登录提示符都没有 = 纯黑屏。
+#   （2025-12-26 踩过这个坑：加了 Conflicts 之后 Live 启动黑屏。）
+#   改为：真要跑的时候，在 ExecStartPre 里自己把 getty@tty1 撤下来（那时已经是 root）。
+ConditionKernelCommandLine=rucheng.install
+After=local-fs.target
+
+[Service]
+Type=idle
+# 安装器要独占 tty1，先把 getty 从同一个终端上停掉；- 前缀 = 失败也无所谓
+ExecStartPre=-/usr/bin/systemctl stop getty@tty1.service
+ExecStartPre=-/usr/bin/systemctl stop display-manager.service
+ExecStart=/usr/bin/rucheng-installer
+StandardInput=tty
+StandardOutput=tty
+StandardError=tty
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+TTYVTDisallocate=no
+UtmpIdentifier=tty1
+# 安装可能要十几分钟，别被启动超时掐掉
+TimeoutSec=0
+
+[Install]
+WantedBy=multi-user.target

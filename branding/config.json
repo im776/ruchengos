@@ -1,0 +1,16 @@
+{
+  "provider": "deepseek",
+  "providers": {
+    "deepseek": {
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "api_key": "$DEEPSEEK_API_KEY"
+    },
+    "deepseek-pro": {
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-v4-pro",
+      "api_key": "$DEEPSEEK_API_KEY"
+    }
+  },
+  "search": { "provider": "bing" }
+}

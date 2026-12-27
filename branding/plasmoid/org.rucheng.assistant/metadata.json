@@ -1,0 +1,26 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Rucheng OS"
+            }
+        ],
+        "Description": "如承常驻 AI 助手：Win10 风格任务栏搜索框 + 圆形 R 助手按钮",
+        "EnabledByDefault": true,
+        "FormFactors": [
+            "desktop"
+        ],
+        "Icon": "rucheng",
+        "Id": "org.rucheng.assistant",
+        "License": "GPL-2.0+",
+        "Name": "如承助手",
+        "Name[zh_CN]": "如承助手",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml"
+}

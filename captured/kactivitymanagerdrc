@@ -1,0 +1,8 @@
+[Favorites]
+favorites=applications:rucheng.desktop,applications:systemsettings.desktop,applications:org.kde.dolphin.desktop,applications:org.kde.konsole.desktop,applications:org.kde.falkon.desktop
+
+[activities]
+28d4fee2-d9d3-4850-b94d-41605902291c=默认
+
+[main]
+currentActivity=28d4fee2-d9d3-4850-b94d-41605902291c

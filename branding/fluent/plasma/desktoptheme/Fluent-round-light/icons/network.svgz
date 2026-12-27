@@ -1,0 +1,4476 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="svg4153"
+   width="22"
+   height="22"
+   version="1.1"
+   viewBox="0 0 22 22"
+   sodipodi:docname="network.svgz"
+   inkscape:version="1.1 (c4e8f9ed74, 2021-05-24)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview869"
+     pagecolor="#dadada"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     showgrid="true"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:snap-nodes="false"
+     inkscape:zoom="3.1859983"
+     inkscape:cx="186.59771"
+     inkscape:cy="82.548695"
+     inkscape:window-width="1920"
+     inkscape:window-height="1006"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4153"
+     inkscape:document-rotation="0"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:object-nodes="true"
+     inkscape:object-paths="false"
+     inkscape:snap-midpoints="false"
+     inkscape:snap-intersection-paths="false"
+     inkscape:snap-global="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid1715"
+       spacingx="1"
+       spacingy="1" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata870">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs4157">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text {
+        color:#31363b;
+      }
+      .ColorScheme-Background {
+        color:#eff0f1;
+      }
+      .ColorScheme-Highlight {
+        color:#3498db;
+      }
+      .ColorScheme-ViewText {
+        color:#31363b;
+      }
+      .ColorScheme-ViewBackground {
+        color:#fcfcfc;
+      }
+      .ColorScheme-ViewHover {
+        color:#93cee9;
+      }
+      .ColorScheme-ViewFocus{
+        color:#3daee9;
+      }
+      .ColorScheme-ButtonText {
+        color:#31363b;
+      }
+      .ColorScheme-ButtonBackground {
+        color:#eff0f1;
+      }
+      .ColorScheme-ButtonHover {
+        color:#93cee9;
+      }
+      .ColorScheme-ButtonFocus{
+        color:#3daee9;
+      }
+      .ColorScheme-NegativeText{
+        color:#e74c3c;
+      }</style>
+  </defs>
+  <g
+     id="edit"
+     transform="translate(-110,-436.35999)">
+    <g
+       id="g4338">
+      <path
+         id="path4341"
+         class="ColorScheme-Text"
+         d="m 337.5,537.36 c -1.2132,0 -2.2203,0.85686 -2.4512,2 H 329 v 1 h 6.0488 c 0.23019,1.1441 1.2373,2 2.4512,2 1.2139,0 2.219,-0.85593 2.4492,-2 H 345 v -1 h -5.0508 c -0.23091,-1.1431 -1.236,-2 -2.4492,-2 z m -6,11 c -1.385,0 -2.5,1.115 -2.5,2.5 0,1.385 1.115,2.5 2.5,2.5 1.2139,0 2.219,-0.85593 2.4492,-2 h 11.051 v -1 h -11.051 c -0.23091,-1.1431 -1.236,-2 -2.4492,-2 z m 0,1 c 0.831,0 1.5,0.669 1.5,1.5 0,0.831 -0.669,1.5 -1.5,1.5 -0.831,0 -1.5,-0.669 -1.5,-1.5 0,-0.831 0.669,-1.5 1.5,-1.5 z"
+         fill="currentColor" />
+      <rect
+         id="rect4344"
+         x="326"
+         y="534.35999"
+         width="22"
+         height="22"
+         fill="none" />
+    </g>
+  </g>
+  <g
+     id="edit-hover"
+     transform="translate(-88,-436.35999)">
+    <g
+       id="g4591">
+      <path
+         id="path4587"
+         class="ColorScheme-ButtonFocus"
+         d="m 337.5,537.36 c -1.2132,0 -2.2203,0.85686 -2.4512,2 H 329 v 1 h 6.0488 c 0.23019,1.1441 1.2373,2 2.4512,2 1.2139,0 2.219,-0.85593 2.4492,-2 H 345 v -1 h -5.0508 c -0.23091,-1.1431 -1.236,-2 -2.4492,-2 z m -6,11 c -1.385,0 -2.5,1.115 -2.5,2.5 0,1.385 1.115,2.5 2.5,2.5 1.2139,0 2.219,-0.85593 2.4492,-2 h 11.051 v -1 h -11.051 c -0.23091,-1.1431 -1.236,-2 -2.4492,-2 z m 0,1 c 0.831,0 1.5,0.669 1.5,1.5 0,0.831 -0.669,1.5 -1.5,1.5 -0.831,0 -1.5,-0.669 -1.5,-1.5 0,-0.831 0.669,-1.5 1.5,-1.5 z"
+         fill="currentColor" />
+      <rect
+         id="rect4589"
+         x="326"
+         y="534.35999"
+         width="22"
+         height="22"
+         fill="none" />
+    </g>
+  </g>
+  <g
+     id="showinfo"
+     transform="translate(216,11.000015)">
+    <rect
+       id="rect4400"
+       x="-22"
+       y="109"
+       width="22"
+       height="22"
+       fill="none" />
+    <g
+       id="layer1-8"
+       class="ColorScheme-Text"
+       transform="translate(-22,-921.36)"
+       fill="currentColor">
+      <rect
+         id="rect4120"
+         class="ColorScheme-Text"
+         x="10"
+         y="1036.4"
+         width="2"
+         height="2" />
+      <rect
+         id="rect4124"
+         class="ColorScheme-Text"
+         x="10"
+         y="1039.4"
+         width="2"
+         height="7" />
+      <path
+         id="rect4129"
+         class="ColorScheme-Text"
+         transform="translate(0,1030.4)"
+         d="m 11,3 c -4.432,0 -8,3.568 -8,8 0,4.432 3.568,8 8,8 4.432,0 8,-3.568 8,-8 0,-4.432 -3.568,-8 -8,-8 z m 0,1 c 3.878,0 7,3.122 7,7 0,3.878 -3.122,7 -7,7 C 7.122,18 4,14.878 4,11 4,7.122 7.122,4 11,4 Z" />
+    </g>
+  </g>
+  <g
+     id="showinfo-hover"
+     transform="translate(238,11.000015)">
+    <rect
+       id="rect4411"
+       x="-22"
+       y="109"
+       width="22"
+       height="22"
+       fill="none" />
+    <g
+       id="g4413"
+       class="ColorScheme-ButtonFocus"
+       transform="translate(-22,-921.36)"
+       fill="currentColor">
+      <rect
+         id="rect4415"
+         class="ColorScheme-ButtonFocus"
+         x="10"
+         y="1036.4"
+         width="2"
+         height="2" />
+      <rect
+         id="rect4417"
+         class="ColorScheme-ButtonFocus"
+         x="10"
+         y="1039.4"
+         width="2"
+         height="7" />
+      <path
+         id="path4419"
+         class="ColorScheme-ButtonFocus"
+         transform="translate(0,1030.4)"
+         d="m 11,3 c -4.432,0 -8,3.568 -8,8 0,4.432 3.568,8 8,8 4.432,0 8,-3.568 8,-8 0,-4.432 -3.568,-8 -8,-8 z m 0,1 c 3.878,0 7,3.122 7,7 0,3.878 -3.122,7 -7,7 C 7.122,18 4,14.878 4,11 4,7.122 7.122,4 11,4 Z" />
+    </g>
+  </g>
+  <g
+     id="network-bluetooth">
+    <rect
+       id="rect4645"
+       x="66"
+       width="22"
+       height="22"
+       fill="none" />
+    <path
+       id="rect4163-9"
+       class="ColorScheme-Text"
+       d="m76.998 3v7.041l-3.293-3.293-2e-3 0.00195c-0.35575-0.35595-0.99605-0.99609-0.99605-0.99609l-0.70703 0.70703 4.5449 4.541-4.5449 4.541 0.70703 0.70703s0.64035-0.64009 0.99609-0.99609h2e-3l3.2949-3.293v7.0391h1l4-4-4-4 4-4-4-4zm1.002 1.416 2.5859 2.5859-2.5859 2.5859zm0 8 2.5859 2.5859-2.5859 2.5859z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-bluetooth-activated"
+     transform="translate(22)">
+    <rect
+       id="rect4674"
+       x="66"
+       width="22"
+       height="22"
+       fill="none" />
+    <path
+       id="path4676"
+       class="ColorScheme-Text"
+       d="m76.998 3v7.041l-3.293-3.293-2e-3 0.00195c-0.35575-0.35595-0.99605-0.99609-0.99605-0.99609l-0.70703 0.70703 4.5449 4.541-4.5449 4.541 0.70703 0.70703s0.64035-0.64009 0.99609-0.99609h2e-3l3.2949-3.293v7.0391h1l4-4-4-4 4-4-4-4h-1.002zm1.002 1.416 2.5859 2.5859-2.5859 2.5859v-5.1719zm-11 5.584a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm4 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm12 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm4 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1zm-9 2.416 2.5859 2.5859-2.5859 2.5859v-5.1719z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-available"
+     transform="translate(-22)">
+    <rect
+       id="rect4662"
+       x="-22"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4664"
+       class="ColorScheme-ButtonFocus"
+       d="m-19-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-100">
+    <rect
+       id="rect4198"
+       x="-22"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4220"
+       class="ColorScheme-Text"
+       d="m-19-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-80">
+    <rect
+       id="rect4196"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4227"
+       class="ColorScheme-Text"
+       d="m3-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4222"
+       class="ColorScheme-Text"
+       d="m17-17-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-60">
+    <rect
+       id="rect4200"
+       x="22"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4229"
+       class="ColorScheme-Text"
+       d="m25-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4231"
+       class="ColorScheme-Text"
+       d="m37-15-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-40">
+    <rect
+       id="rect4202"
+       x="44"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4233"
+       class="ColorScheme-Text"
+       d="m47-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4235"
+       class="ColorScheme-Text"
+       d="m57-13-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-20">
+    <rect
+       id="rect4293"
+       x="66"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4315"
+       class="ColorScheme-Text"
+       d="m69-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4317"
+       class="ColorScheme-Text"
+       d="m76-10-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-0"
+     transform="translate(-22)">
+    <rect
+       id="rect4295"
+       x="110"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4330"
+       class="ColorScheme-Text"
+       d="m113-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+  </g>
+  <g
+     id="network-mobile-100-locked">
+    <rect
+       id="rect4230"
+       x="-22"
+       y="-44"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4238"
+       class="ColorScheme-Text"
+       d="m-3-41-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path4340-4"
+       class="ColorScheme-Text"
+       d="m-4-32c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-locked">
+    <rect
+       id="rect4760"
+       y="-44"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4762"
+       class="ColorScheme-Text"
+       d="m19-41-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4764"
+       class="ColorScheme-Text"
+       d="m18-32c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4790"
+       class="ColorScheme-Text"
+       d="m17-39-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-60-locked">
+    <rect
+       id="rect4766"
+       x="22"
+       y="-44"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4768"
+       class="ColorScheme-Text"
+       d="m41-41-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4770"
+       class="ColorScheme-Text"
+       d="m40-32c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4792"
+       class="ColorScheme-Text"
+       d="m37-37-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-40-locked">
+    <rect
+       id="rect4772"
+       x="44"
+       y="-44"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4774"
+       class="ColorScheme-Text"
+       d="m63-41-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4776"
+       class="ColorScheme-Text"
+       d="m62-32c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4794"
+       class="ColorScheme-Text"
+       d="m57-35-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-20-locked">
+    <rect
+       id="rect4778"
+       x="66"
+       y="-44"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4780"
+       class="ColorScheme-Text"
+       d="m85-41-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4782"
+       class="ColorScheme-Text"
+       d="m84-32c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4796"
+       class="ColorScheme-Text"
+       d="m76-32-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-mobile-0-locked">
+    <rect
+       id="rect4784"
+       x="88"
+       y="-44"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4786"
+       class="ColorScheme-Text"
+       d="m107-41-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4788"
+       class="ColorScheme-Text"
+       d="m106-32c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-gprs">
+    <rect
+       id="rect4814"
+       x="-22"
+       y="-66"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4816"
+       class="ColorScheme-Text"
+       d="m-19-47 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="rect4976-4"
+       class="ColorScheme-Text"
+       d="m-19-63v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-gprs">
+    <rect
+       id="rect4820"
+       y="-66"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4822"
+       class="ColorScheme-Text"
+       d="m3-47 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4824"
+       class="ColorScheme-Text"
+       d="m17-61-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5058"
+       class="ColorScheme-Text"
+       d="m3-63v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-gprs">
+    <rect
+       id="rect4828"
+       x="22"
+       y="-66"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4830"
+       class="ColorScheme-Text"
+       d="m25-47 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4832"
+       class="ColorScheme-Text"
+       d="m37-59-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5060"
+       class="ColorScheme-Text"
+       d="m25-63v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-gprs">
+    <rect
+       id="rect4836"
+       x="44"
+       y="-66"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4838"
+       class="ColorScheme-Text"
+       d="m47-47 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4840"
+       class="ColorScheme-Text"
+       d="m57-57-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5062"
+       class="ColorScheme-Text"
+       d="m47-63v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-gprs">
+    <rect
+       id="rect4844"
+       x="66"
+       y="-66"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4846"
+       class="ColorScheme-Text"
+       d="m69-47 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4848"
+       class="ColorScheme-Text"
+       d="m76-54-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5064"
+       class="ColorScheme-Text"
+       d="m69-63v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-gprs">
+    <rect
+       id="rect4852"
+       x="88"
+       y="-66"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4854"
+       class="ColorScheme-Text"
+       d="m91-47 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5066"
+       class="ColorScheme-Text"
+       d="m91-63v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-gprs-locked">
+    <rect
+       id="rect4856"
+       x="-22"
+       y="-88"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4858"
+       class="ColorScheme-Text"
+       d="m-3-85-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path4860"
+       class="ColorScheme-Text"
+       d="m-4-76c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5068"
+       class="ColorScheme-Text"
+       d="m-19-85v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-gprs-locked">
+    <rect
+       id="rect4862"
+       y="-88"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4864"
+       class="ColorScheme-Text"
+       d="m19-85-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4866"
+       class="ColorScheme-Text"
+       d="m18-76c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4892"
+       class="ColorScheme-Text"
+       d="m17-83-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5070"
+       class="ColorScheme-Text"
+       d="m3-85v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-gprs-locked">
+    <rect
+       id="rect4868"
+       x="22"
+       y="-88"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4870"
+       class="ColorScheme-Text"
+       d="m41-85-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4872"
+       class="ColorScheme-Text"
+       d="m40-76c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4894"
+       class="ColorScheme-Text"
+       d="m37-81-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5072"
+       class="ColorScheme-Text"
+       d="m25-85v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-gprs-locked">
+    <rect
+       id="rect4874"
+       x="44"
+       y="-88"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4876"
+       class="ColorScheme-Text"
+       d="m63-85-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4878"
+       class="ColorScheme-Text"
+       d="m62-76c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4896"
+       class="ColorScheme-Text"
+       d="m57-79-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5074"
+       class="ColorScheme-Text"
+       d="m47-85v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-gprs-locked">
+    <rect
+       id="rect4880"
+       x="66"
+       y="-88"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4882"
+       class="ColorScheme-Text"
+       d="m85-85-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4884"
+       class="ColorScheme-Text"
+       d="m84-76c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path4898"
+       class="ColorScheme-Text"
+       d="m76-76-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5076"
+       class="ColorScheme-Text"
+       d="m69-85v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-gprs-locked">
+    <rect
+       id="rect4886"
+       x="88"
+       y="-88"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4888"
+       class="ColorScheme-Text"
+       d="m107-85-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path4890"
+       class="ColorScheme-Text"
+       d="m106-76c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5078"
+       class="ColorScheme-Text"
+       d="m91-85v5h4v-3h-2v1h1v1h-2v-3h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-edge">
+    <rect
+       id="rect5082"
+       x="-22"
+       y="-110"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5084"
+       class="ColorScheme-Text"
+       d="m-19-91 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="rect5000"
+       class="ColorScheme-Text"
+       d="m-19-107v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-edge">
+    <rect
+       id="rect5088"
+       y="-110"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5090"
+       class="ColorScheme-Text"
+       d="m3-91 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5092"
+       class="ColorScheme-Text"
+       d="m17-105-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5196"
+       class="ColorScheme-Text"
+       d="m3-107v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-edge">
+    <rect
+       id="rect5096"
+       x="22"
+       y="-110"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5098"
+       class="ColorScheme-Text"
+       d="m25-91 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5100"
+       class="ColorScheme-Text"
+       d="m37-103-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5198"
+       class="ColorScheme-Text"
+       d="m25-107v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-edge">
+    <rect
+       id="rect5104"
+       x="44"
+       y="-110"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5106"
+       class="ColorScheme-Text"
+       d="m47-91 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5108"
+       class="ColorScheme-Text"
+       d="m57-101-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5200"
+       class="ColorScheme-Text"
+       d="m47-107v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-edge">
+    <rect
+       id="rect5112"
+       x="66"
+       y="-110"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5114"
+       class="ColorScheme-Text"
+       d="m69-91 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5116"
+       class="ColorScheme-Text"
+       d="m76-98-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5202"
+       class="ColorScheme-Text"
+       d="m69-107v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-edge">
+    <rect
+       id="rect5120"
+       x="88"
+       y="-110"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5122"
+       class="ColorScheme-Text"
+       d="m91-91 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5204"
+       class="ColorScheme-Text"
+       d="m91-107v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-edge-locked">
+    <rect
+       id="rect5124"
+       x="-22"
+       y="-132"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5126"
+       class="ColorScheme-Text"
+       d="m-3-129-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5128"
+       class="ColorScheme-Text"
+       d="m-4-120c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5206"
+       class="ColorScheme-Text"
+       d="m-19-129v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-edge-locked">
+    <rect
+       id="rect5130"
+       y="-132"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5132"
+       class="ColorScheme-Text"
+       d="m19-129-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5134"
+       class="ColorScheme-Text"
+       d="m18-120c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5160"
+       class="ColorScheme-Text"
+       d="m17-127-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5208"
+       class="ColorScheme-Text"
+       d="m3-129v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-edge-locked">
+    <rect
+       id="rect5136"
+       x="22"
+       y="-132"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5138"
+       class="ColorScheme-Text"
+       d="m41-129-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5140"
+       class="ColorScheme-Text"
+       d="m40-120c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5162"
+       class="ColorScheme-Text"
+       d="m37-125-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5210"
+       class="ColorScheme-Text"
+       d="m25-129v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-edge-locked">
+    <rect
+       id="rect5142"
+       x="44"
+       y="-132"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5144"
+       class="ColorScheme-Text"
+       d="m63-129-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5146"
+       class="ColorScheme-Text"
+       d="m62-120c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5164"
+       class="ColorScheme-Text"
+       d="m57-123-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5212"
+       class="ColorScheme-Text"
+       d="m47-129v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-edge-locked">
+    <rect
+       id="rect5148"
+       x="66"
+       y="-132"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5150"
+       class="ColorScheme-Text"
+       d="m85-129-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5152"
+       class="ColorScheme-Text"
+       d="m84-120c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5166"
+       class="ColorScheme-Text"
+       d="m76-120-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5214"
+       class="ColorScheme-Text"
+       d="m69-129v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-edge-locked">
+    <rect
+       id="rect5154"
+       x="88"
+       y="-132"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5156"
+       class="ColorScheme-Text"
+       d="m107-129-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5158"
+       class="ColorScheme-Text"
+       d="m106-120c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5216"
+       class="ColorScheme-Text"
+       d="m91-129v5h4v-1h-3v-1h2v-1h-2v-1h3v-1h-4z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-umts">
+    <rect
+       id="rect5218"
+       x="-22"
+       y="-154"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5220"
+       class="ColorScheme-Text"
+       d="m-19-135 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="rect4990"
+       class="ColorScheme-Text"
+       d="m-19-151v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-umts">
+    <rect
+       id="rect5222"
+       y="-154"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5224"
+       class="ColorScheme-Text"
+       d="m3-135 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5226"
+       class="ColorScheme-Text"
+       d="m17-149-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5335"
+       class="ColorScheme-Text"
+       d="m3-151v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-umts">
+    <rect
+       id="rect5230"
+       x="22"
+       y="-154"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5232"
+       class="ColorScheme-Text"
+       d="m25-135 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5234"
+       class="ColorScheme-Text"
+       d="m37-147-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5351"
+       class="ColorScheme-Text"
+       d="m25-151v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-umts">
+    <rect
+       id="rect5236"
+       x="44"
+       y="-154"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5238"
+       class="ColorScheme-Text"
+       d="m47-135 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5240"
+       class="ColorScheme-Text"
+       d="m57-145-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5353"
+       class="ColorScheme-Text"
+       d="m47-151v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-umts">
+    <rect
+       id="rect5242"
+       x="66"
+       y="-154"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5244"
+       class="ColorScheme-Text"
+       d="m69-135 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5246"
+       class="ColorScheme-Text"
+       d="m76-142-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5359"
+       class="ColorScheme-Text"
+       d="m69-151v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-umts">
+    <rect
+       id="rect5248"
+       x="88"
+       y="-154"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5250"
+       class="ColorScheme-Text"
+       d="m91-135 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5361"
+       class="ColorScheme-Text"
+       d="m91-151v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-umts-locked">
+    <rect
+       id="rect5252"
+       x="-22"
+       y="-176"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5254"
+       class="ColorScheme-Text"
+       d="m-3-173-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5256"
+       class="ColorScheme-Text"
+       d="m-4-164c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5347"
+       class="ColorScheme-Text"
+       d="m-19-173v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-umts-locked">
+    <rect
+       id="rect5258"
+       y="-176"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5260"
+       class="ColorScheme-Text"
+       d="m19-173-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5262"
+       class="ColorScheme-Text"
+       d="m18-164c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5288"
+       class="ColorScheme-Text"
+       d="m17-171-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5349"
+       class="ColorScheme-Text"
+       d="m3-173v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-umts-locked">
+    <rect
+       id="rect5264"
+       x="22"
+       y="-176"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5266"
+       class="ColorScheme-Text"
+       d="m41-173-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5268"
+       class="ColorScheme-Text"
+       d="m40-164c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5290"
+       class="ColorScheme-Text"
+       d="m37-169-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5355"
+       class="ColorScheme-Text"
+       d="m25-173v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-umts-locked">
+    <rect
+       id="rect5270"
+       x="44"
+       y="-176"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5272"
+       class="ColorScheme-Text"
+       d="m63-173-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5274"
+       class="ColorScheme-Text"
+       d="m62-164c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5292"
+       class="ColorScheme-Text"
+       d="m57-167-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5357"
+       class="ColorScheme-Text"
+       d="m47-173v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-umts-locked">
+    <rect
+       id="rect5276"
+       x="66"
+       y="-176"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5278"
+       class="ColorScheme-Text"
+       d="m85-173-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5280"
+       class="ColorScheme-Text"
+       d="m84-164c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5294"
+       class="ColorScheme-Text"
+       d="m76-164-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5363"
+       class="ColorScheme-Text"
+       d="m69-173v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-umts-locked">
+    <rect
+       id="rect5282"
+       x="88"
+       y="-176"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5284"
+       class="ColorScheme-Text"
+       d="m107-173-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5286"
+       class="ColorScheme-Text"
+       d="m106-164c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5365"
+       class="ColorScheme-Text"
+       d="m91-173v5h4v-5h-1v4h-2v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-hspa">
+    <rect
+       id="rect5369"
+       x="-22"
+       y="-198"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5371"
+       class="ColorScheme-Text"
+       d="m-19-179 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="rect5018"
+       class="ColorScheme-Text"
+       d="m-19-195v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-hspa">
+    <rect
+       id="rect5375"
+       y="-198"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5377"
+       class="ColorScheme-Text"
+       d="m3-179 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5379"
+       class="ColorScheme-Text"
+       d="m17-193-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5495"
+       class="ColorScheme-Text"
+       d="m3-195v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-hspa">
+    <rect
+       id="rect5383"
+       x="22"
+       y="-198"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5385"
+       class="ColorScheme-Text"
+       d="m25-179 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5387"
+       class="ColorScheme-Text"
+       d="m37-191-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5501"
+       class="ColorScheme-Text"
+       d="m25-195v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-hspa">
+    <rect
+       id="rect5391"
+       x="44"
+       y="-198"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5393"
+       class="ColorScheme-Text"
+       d="m47-179 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5395"
+       class="ColorScheme-Text"
+       d="m57-189-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5503"
+       class="ColorScheme-Text"
+       d="m47-195v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-hspa">
+    <rect
+       id="rect5399"
+       x="66"
+       y="-198"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5401"
+       class="ColorScheme-Text"
+       d="m69-179 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5403"
+       class="ColorScheme-Text"
+       d="m76-186-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5509"
+       class="ColorScheme-Text"
+       d="m69-195v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-hspa">
+    <rect
+       id="rect5407"
+       x="88"
+       y="-198"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5409"
+       class="ColorScheme-Text"
+       d="m91-179 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5511"
+       class="ColorScheme-Text"
+       d="m91-195v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-hspa-locked">
+    <rect
+       id="rect5411"
+       x="-22"
+       y="-220"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5413"
+       class="ColorScheme-Text"
+       d="m-3-217-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5415"
+       class="ColorScheme-Text"
+       d="m-4-208c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5497"
+       class="ColorScheme-Text"
+       d="m-19-217v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-hspa-locked">
+    <rect
+       id="rect5417"
+       y="-220"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5419"
+       class="ColorScheme-Text"
+       d="m19-217-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5421"
+       class="ColorScheme-Text"
+       d="m18-208c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5447"
+       class="ColorScheme-Text"
+       d="m17-215-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5499"
+       class="ColorScheme-Text"
+       d="m3-217v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-hspa-locked">
+    <rect
+       id="rect5423"
+       x="22"
+       y="-220"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5425"
+       class="ColorScheme-Text"
+       d="m41-217-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5427"
+       class="ColorScheme-Text"
+       d="m40-208c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5449"
+       class="ColorScheme-Text"
+       d="m37-213-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5505"
+       class="ColorScheme-Text"
+       d="m25-217v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-hspa-locked">
+    <rect
+       id="rect5429"
+       x="44"
+       y="-220"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5431"
+       class="ColorScheme-Text"
+       d="m63-217-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5433"
+       class="ColorScheme-Text"
+       d="m62-208c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5451"
+       class="ColorScheme-Text"
+       d="m57-211-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5507"
+       class="ColorScheme-Text"
+       d="m47-217v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-hspa-locked">
+    <rect
+       id="rect5435"
+       x="66"
+       y="-220"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5437"
+       class="ColorScheme-Text"
+       d="m85-217-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5439"
+       class="ColorScheme-Text"
+       d="m84-208c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5453"
+       class="ColorScheme-Text"
+       d="m76-208-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5513"
+       class="ColorScheme-Text"
+       d="m69-217v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-hspa-locked">
+    <rect
+       id="rect5441"
+       x="88"
+       y="-220"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5443"
+       class="ColorScheme-Text"
+       d="m107-217-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5445"
+       class="ColorScheme-Text"
+       d="m106-208c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5515"
+       class="ColorScheme-Text"
+       d="m91-217v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-hsupa">
+    <rect
+       id="rect5517"
+       x="-22"
+       y="-242"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5519"
+       class="ColorScheme-Text"
+       d="m-19-223 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5033"
+       class="ColorScheme-Text"
+       d="m-19-239v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-hsupa">
+    <rect
+       id="rect5521"
+       y="-242"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5523"
+       class="ColorScheme-Text"
+       d="m3-223 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5525"
+       class="ColorScheme-Text"
+       d="m17-237-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5641"
+       class="ColorScheme-Text"
+       d="m3-239v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-hsupa">
+    <rect
+       id="rect5527"
+       x="22"
+       y="-242"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5529"
+       class="ColorScheme-Text"
+       d="m25-223 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5531"
+       class="ColorScheme-Text"
+       d="m37-235-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5645"
+       class="ColorScheme-Text"
+       d="m25-239v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-hsupa">
+    <rect
+       id="rect5533"
+       x="44"
+       y="-242"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5535"
+       class="ColorScheme-Text"
+       d="m47-223 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5537"
+       class="ColorScheme-Text"
+       d="m57-233-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5649"
+       class="ColorScheme-Text"
+       d="m47-239v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-hsupa">
+    <rect
+       id="rect5539"
+       x="66"
+       y="-242"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5541"
+       class="ColorScheme-Text"
+       d="m69-223 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5543"
+       class="ColorScheme-Text"
+       d="m76-230-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5653"
+       class="ColorScheme-Text"
+       d="m69-239v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-hsupa">
+    <rect
+       id="rect5545"
+       x="88"
+       y="-242"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5547"
+       class="ColorScheme-Text"
+       d="m91-223 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5657"
+       class="ColorScheme-Text"
+       d="m91-239v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-hsupa-locked">
+    <rect
+       id="rect5549"
+       x="-22"
+       y="-264"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5551"
+       class="ColorScheme-Text"
+       d="m-3-261-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5553"
+       class="ColorScheme-Text"
+       d="m-4-252c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5639"
+       class="ColorScheme-Text"
+       d="m-19-261v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-hsupa-locked">
+    <rect
+       id="rect5555"
+       y="-264"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5557"
+       class="ColorScheme-Text"
+       d="m19-261-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5559"
+       class="ColorScheme-Text"
+       d="m18-252c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5585"
+       class="ColorScheme-Text"
+       d="m17-259-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5643"
+       class="ColorScheme-Text"
+       d="m3-261v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-hsupa-locked">
+    <rect
+       id="rect5561"
+       x="22"
+       y="-264"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5563"
+       class="ColorScheme-Text"
+       d="m41-261-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5565"
+       class="ColorScheme-Text"
+       d="m40-252c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5587"
+       class="ColorScheme-Text"
+       d="m37-257-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5647"
+       class="ColorScheme-Text"
+       d="m25-261v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-hsupa-locked">
+    <rect
+       id="rect5567"
+       x="44"
+       y="-264"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5569"
+       class="ColorScheme-Text"
+       d="m63-261-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5571"
+       class="ColorScheme-Text"
+       d="m62-252c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5589"
+       class="ColorScheme-Text"
+       d="m57-255-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5651"
+       class="ColorScheme-Text"
+       d="m47-261v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-hsupa-locked">
+    <rect
+       id="rect5573"
+       x="66"
+       y="-264"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5575"
+       class="ColorScheme-Text"
+       d="m85-261-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5577"
+       class="ColorScheme-Text"
+       d="m84-252c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5591"
+       class="ColorScheme-Text"
+       d="m76-252-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5655"
+       class="ColorScheme-Text"
+       d="m69-261v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-hsupa-locked">
+    <rect
+       id="rect5579"
+       x="88"
+       y="-264"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5581"
+       class="ColorScheme-Text"
+       d="m107-261-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5583"
+       class="ColorScheme-Text"
+       d="m106-252c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5659"
+       class="ColorScheme-Text"
+       d="m91-261v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm6 0-1 2h2l-1-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-hsdpa">
+    <rect
+       id="rect5661"
+       x="-22"
+       y="-286"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5663"
+       class="ColorScheme-Text"
+       d="m-19-267 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5037"
+       class="ColorScheme-Text"
+       d="m-19-283v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-hsdpa">
+    <rect
+       id="rect5665"
+       y="-286"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5667"
+       class="ColorScheme-Text"
+       d="m3-267 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5669"
+       class="ColorScheme-Text"
+       d="m17-281-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5936"
+       class="ColorScheme-Text"
+       d="m6.5-283v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-hsdpa">
+    <rect
+       id="rect5671"
+       x="22"
+       y="-286"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5673"
+       class="ColorScheme-Text"
+       d="m25-267 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5675"
+       class="ColorScheme-Text"
+       d="m37-279-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5940"
+       class="ColorScheme-Text"
+       d="m25-283v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-hsdpa">
+    <rect
+       id="rect5677"
+       x="44"
+       y="-286"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5679"
+       class="ColorScheme-Text"
+       d="m47-267 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5681"
+       class="ColorScheme-Text"
+       d="m57-277-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5944"
+       class="ColorScheme-Text"
+       d="m50.5-283v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-hsdpa">
+    <rect
+       id="rect5683"
+       x="66"
+       y="-286"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5685"
+       class="ColorScheme-Text"
+       d="m69-267 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5687"
+       class="ColorScheme-Text"
+       d="m76-274-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5948"
+       class="ColorScheme-Text"
+       d="m69-283v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-hsdpa">
+    <rect
+       id="rect5689"
+       x="88"
+       y="-286"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5691"
+       class="ColorScheme-Text"
+       d="m91-267 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5952"
+       class="ColorScheme-Text"
+       d="m94.5-283v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-hsdpa-locked">
+    <rect
+       id="rect5693"
+       x="-22"
+       y="-308"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5695"
+       class="ColorScheme-Text"
+       d="m-3-305-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5697"
+       class="ColorScheme-Text"
+       d="m-4-296c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5934"
+       class="ColorScheme-Text"
+       d="m-19-305v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-hsdpa-locked">
+    <rect
+       id="rect5699"
+       y="-308"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5701"
+       class="ColorScheme-Text"
+       d="m19-305-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5703"
+       class="ColorScheme-Text"
+       d="m18-296c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5729"
+       class="ColorScheme-Text"
+       d="m17-303-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5938"
+       class="ColorScheme-Text"
+       d="m6.5-305v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-hsdpa-locked">
+    <rect
+       id="rect5705"
+       x="22"
+       y="-308"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5707"
+       class="ColorScheme-Text"
+       d="m41-305-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5709"
+       class="ColorScheme-Text"
+       d="m40-296c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5731"
+       class="ColorScheme-Text"
+       d="m37-301-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5942"
+       class="ColorScheme-Text"
+       d="m25-305v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-hsdpa-locked">
+    <rect
+       id="rect5711"
+       x="44"
+       y="-308"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5713"
+       class="ColorScheme-Text"
+       d="m63-305-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5715"
+       class="ColorScheme-Text"
+       d="m62-296c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5733"
+       class="ColorScheme-Text"
+       d="m57-299-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5946"
+       class="ColorScheme-Text"
+       d="m50.5-305v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-hsdpa-locked">
+    <rect
+       id="rect5717"
+       x="66"
+       y="-308"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5719"
+       class="ColorScheme-Text"
+       d="m85-305-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5721"
+       class="ColorScheme-Text"
+       d="m84-296c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5735"
+       class="ColorScheme-Text"
+       d="m76-296-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5950"
+       class="ColorScheme-Text"
+       d="m69-305v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-hsdpa-locked">
+    <rect
+       id="rect5723"
+       x="88"
+       y="-308"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5725"
+       class="ColorScheme-Text"
+       d="m107-305-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5727"
+       class="ColorScheme-Text"
+       d="m106-296c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5954"
+       class="ColorScheme-Text"
+       d="m94.5-305v5h1v-2h2v2h1v-5h-1v2h-2v-2h-1zm5 0 1 2 1-2h-2z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-lte"
+     transform="translate(0,44)">
+    <rect
+       id="rect5858"
+       x="-22"
+       y="-374"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5860"
+       class="ColorScheme-Text"
+       d="m-19-355 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="rect5010"
+       class="ColorScheme-Text"
+       d="m-19-371v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-lte"
+     transform="translate(0,44)">
+    <rect
+       id="rect5862"
+       y="-374"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5864"
+       class="ColorScheme-Text"
+       d="m3-355 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5866"
+       class="ColorScheme-Text"
+       d="m17-369-14 14h14z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6017"
+       class="ColorScheme-Text"
+       d="m3-371v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-lte"
+     transform="translate(0,44)">
+    <rect
+       id="rect5868"
+       x="22"
+       y="-374"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5870"
+       class="ColorScheme-Text"
+       d="m25-355 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5872"
+       class="ColorScheme-Text"
+       d="m37-367-12 12h12z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6019"
+       class="ColorScheme-Text"
+       d="m25-371v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-lte"
+     transform="translate(0,44)">
+    <rect
+       id="rect5874"
+       x="44"
+       y="-374"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5876"
+       class="ColorScheme-Text"
+       d="m47-355 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5878"
+       class="ColorScheme-Text"
+       d="m57-365-10 10h10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6021"
+       class="ColorScheme-Text"
+       d="m47-371v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-lte"
+     transform="translate(0,44)">
+    <rect
+       id="rect5880"
+       x="66"
+       y="-374"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5882"
+       class="ColorScheme-Text"
+       d="m69-355 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5884"
+       class="ColorScheme-Text"
+       d="m76-362-7 7h7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6023"
+       class="ColorScheme-Text"
+       d="m69-371v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-lte"
+     transform="translate(0,44)">
+    <rect
+       id="rect5886"
+       x="88"
+       y="-374"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5888"
+       class="ColorScheme-Text"
+       d="m91-355 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path6025"
+       class="ColorScheme-Text"
+       d="m91-371v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-100-lte-locked"
+     transform="translate(0,44)">
+    <rect
+       id="rect5890"
+       x="-22"
+       y="-396"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5892"
+       class="ColorScheme-Text"
+       d="m-3-393-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path5894"
+       class="ColorScheme-Text"
+       d="m-4-384c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path6027"
+       class="ColorScheme-Text"
+       d="m-19-393v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-80-lte-locked"
+     transform="translate(0,44)">
+    <rect
+       id="rect5896"
+       y="-396"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5898"
+       class="ColorScheme-Text"
+       d="m19-393-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5900"
+       class="ColorScheme-Text"
+       d="m18-384c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5926"
+       class="ColorScheme-Text"
+       d="m17-391-14 14h11v-3l1-1v-2l2-2v-6z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6029"
+       class="ColorScheme-Text"
+       d="m3-393v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-60-lte-locked"
+     transform="translate(0,44)">
+    <rect
+       id="rect5902"
+       x="22"
+       y="-396"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5904"
+       class="ColorScheme-Text"
+       d="m41-393-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5906"
+       class="ColorScheme-Text"
+       d="m40-384c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5928"
+       class="ColorScheme-Text"
+       d="m37-389-12 12h11v-3l1-1v-8z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6031"
+       class="ColorScheme-Text"
+       d="m25-393v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-40-lte-locked"
+     transform="translate(0,44)">
+    <rect
+       id="rect5908"
+       x="44"
+       y="-396"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5910"
+       class="ColorScheme-Text"
+       d="m63-393-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5912"
+       class="ColorScheme-Text"
+       d="m62-384c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5930"
+       class="ColorScheme-Text"
+       d="m57-387-10 10h10v-10z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6033"
+       class="ColorScheme-Text"
+       d="m47-393v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-20-lte-locked"
+     transform="translate(0,44)">
+    <rect
+       id="rect5914"
+       x="66"
+       y="-396"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5916"
+       class="ColorScheme-Text"
+       d="m85-393-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5918"
+       class="ColorScheme-Text"
+       d="m84-384c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path5932"
+       class="ColorScheme-Text"
+       d="m76-384-7 7h7v-7z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+    <path
+       id="path6035"
+       class="ColorScheme-Text"
+       d="m69-393v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-0-lte-locked"
+     transform="translate(0,44)">
+    <rect
+       id="rect5920"
+       x="88"
+       y="-396"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path5922"
+       class="ColorScheme-Text"
+       d="m107-393-16 16h11v-3l1-1v-2l2-2h2v-8z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path5924"
+       class="ColorScheme-Text"
+       d="m106-384c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm0 1c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+    <path
+       id="path6037"
+       class="ColorScheme-Text"
+       d="m91-393v5h4v-1h-3v-4h-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-on"
+     transform="translate(-44)">
+    <rect
+       id="rect4198-0"
+       x="-22"
+       y="-22"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".55" />
+    <path
+       id="path4220-4"
+       class="ColorScheme-Text"
+       d="m-19-3 16-16v16z"
+       fill="currentColor"
+       fill-rule="evenodd" />
+  </g>
+  <g
+     id="network-bluetooth-activated-locked"
+     transform="translate(66)">
+    <rect
+       id="rect4674-6"
+       x="66"
+       width="22"
+       height="22"
+       fill="none" />
+    <path
+       id="path4676-7"
+       class="ColorScheme-Text"
+       transform="translate(-66)"
+       d="m143 3v7.0411l-3.293-3.293-0.00196 0.0019531c-0.35574-0.35595-0.99609-0.99609-0.99609-0.99609l-0.70703 0.70703 4.5449 4.541-4.5449 4.541 0.70703 0.70703s0.64035-0.64009 0.99609-0.99609h0.00196l3.2949-3.293v7.0391h1l4-4-4-4 4-4-4-4h-1.002zm1.002 1.416 2.5859 2.5859-2.5859 2.5859v-5.1719zm-11 5.584c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1 1-0.44772 1-1-0.44772-1-1-1zm4 0c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1 1-0.44772 1-1-0.44772-1-1-1zm14 2c-1.108 0-2 0.892-2 2v2h-1v3h6v-3h-1v-2c0-1.108-0.892-2-2-2zm-7 0.41602 2.5859 2.5859-2.5859 2.5859v-5.1719zm7 0.58398c0.554 0 1 0.446 1 1v2h-2v-2c0-0.554 0.446-1 1-1z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-mobile-off"
+     transform="translate(-36,-74)">
+    <rect
+       id="rect4437-6"
+       x="146"
+       y="52"
+       width="22"
+       height="22"
+       fill="none"
+       opacity=".2" />
+    <path
+       id="path4439-7"
+       class="ColorScheme-Text"
+       d="m165 55-16 16h12.902l-0.85351-0.85352 2.1523-2.1504-2.1523-2.1523 1.3086-1.3066 0.45899-0.46094 2.1523 2.1523 0.0312-0.03125z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       opacity=".35" />
+    <path
+       id="path6"
+       class="ColorScheme-NegativeText"
+       d="m162.82 64.996-0.84844 0.84844 2.1516 2.1516-2.1516 2.1516 0.84844 0.84844 2.1516-2.1516 2.1516 2.1516 0.84844-0.84844-2.1516-2.1516 2.1516-2.1516-0.84844-0.84844-2.1516 2.1516z"
+       fill="currentColor" />
+  </g>
+  <g
+     id="network-wireless-100-locked"
+     transform="translate(-155.00473,70.49365)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect22966"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g22976"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path22968"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path22970"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path22972"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path22974"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+    <path
+       id="path22978"
+       d="m 153,51 c -1.108,0 -2,0.892 -2,2 v 1 c -0.554,0 -1,0.446 -1,1 v 1 c 0,0.554 0.446,1 1,1 h 4 c 0.554,0 1,-0.446 1,-1 v -1 c 0,-0.554 -0.446,-1 -1,-1 v -1 c 0,-1.108 -0.892,-2 -2,-2 z m 0,1 c 0.554,0 1,0.446 1,1 v 1 h -2 v -1 c 0,-0.554 0.446,-1 1,-1 z m -2,3 h 4 v 1 h -4 z"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wireless-100"
+     transform="translate(-155.00473,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23387"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23397"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23389"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23391"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23393"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23395"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-80-locked"
+     transform="translate(-131.00473,70.49365)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23483"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23493"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23485"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23487"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23489"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23491"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+    <path
+       id="path23495"
+       d="m 153,51 c -1.108,0 -2,0.892 -2,2 v 1 c -0.554,0 -1,0.446 -1,1 v 1 c 0,0.554 0.446,1 1,1 h 4 c 0.554,0 1,-0.446 1,-1 v -1 c 0,-0.554 -0.446,-1 -1,-1 v -1 c 0,-1.108 -0.892,-2 -2,-2 z m 0,1 c 0.554,0 1,0.446 1,1 v 1 h -2 v -1 c 0,-0.554 0.446,-1 1,-1 z m -2,3 h 4 v 1 h -4 z"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wireless-80"
+     transform="translate(-131.00473,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23499"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23509"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23501"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23503"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23505"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23507"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-60-locked"
+     transform="translate(-105.00278,70.49365)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23513"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23523"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23515"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23517"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.65" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23519"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23521"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+    <path
+       id="path23525"
+       d="m 153,51 c -1.108,0 -2,0.892 -2,2 v 1 c -0.554,0 -1,0.446 -1,1 v 1 c 0,0.554 0.446,1 1,1 h 4 c 0.554,0 1,-0.446 1,-1 v -1 c 0,-0.554 -0.446,-1 -1,-1 v -1 c 0,-1.108 -0.892,-2 -2,-2 z m 0,1 c 0.554,0 1,0.446 1,1 v 1 h -2 v -1 c 0,-0.554 0.446,-1 1,-1 z m -2,3 h 4 v 1 h -4 z"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wireless-60"
+     transform="translate(-105.00278,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23529"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23539"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23531"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23533"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.65" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23535"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23537"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-40-locked"
+     transform="translate(-81.007507,70.49365)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23543"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23553"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23545"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23547"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23549"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.65" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23551"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+    <path
+       id="path23555"
+       d="m 153,51 c -1.108,0 -2,0.892 -2,2 v 1 c -0.554,0 -1,0.446 -1,1 v 1 c 0,0.554 0.446,1 1,1 h 4 c 0.554,0 1,-0.446 1,-1 v -1 c 0,-0.554 -0.446,-1 -1,-1 v -1 c 0,-1.108 -0.892,-2 -2,-2 z m 0,1 c 0.554,0 1,0.446 1,1 v 1 h -2 v -1 c 0,-0.554 0.446,-1 1,-1 z m -2,3 h 4 v 1 h -4 z"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wireless-40"
+     transform="translate(-81.007507,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23559"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23569"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23561"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23563"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23565"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.65" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23567"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-20-locked"
+     transform="translate(-56.002777,70.49365)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23573"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23583"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23575"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23577"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23579"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23581"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+    <path
+       id="path23585"
+       d="m 153,51 c -1.108,0 -2,0.892 -2,2 v 1 c -0.554,0 -1,0.446 -1,1 v 1 c 0,0.554 0.446,1 1,1 h 4 c 0.554,0 1,-0.446 1,-1 v -1 c 0,-0.554 -0.446,-1 -1,-1 v -1 c 0,-1.108 -0.892,-2 -2,-2 z m 0,1 c 0.554,0 1,0.446 1,1 v 1 h -2 v -1 c 0,-0.554 0.446,-1 1,-1 z m -2,3 h 4 v 1 h -4 z"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wireless-20"
+     transform="translate(-56.002777,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23589"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23599"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23591"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23593"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23595"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23597"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-0-locked"
+     transform="translate(-31.002777,70.49365)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23603"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23613"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23605"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23607"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23609"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23611"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+    </g>
+    <path
+       id="path23615"
+       d="m 153,51 c -1.108,0 -2,0.892 -2,2 v 1 c -0.554,0 -1,0.446 -1,1 v 1 c 0,0.554 0.446,1 1,1 h 4 c 0.554,0 1,-0.446 1,-1 v -1 c 0,-0.554 -0.446,-1 -1,-1 v -1 c 0,-1.108 -0.892,-2 -2,-2 z m 0,1 c 0.554,0 1,0.446 1,1 v 1 h -2 v -1 c 0,-0.554 0.446,-1 1,-1 z m -2,3 h 4 v 1 h -4 z"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wireless-0"
+     transform="translate(-31.002777,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect23619"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g23629"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path23621"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path23623"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path23625"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path23627"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-100-limited"
+     transform="translate(-155.00473,40.49365)">
+    <g
+       id="g1899"
+       transform="translate(0,65)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1887"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g1897"
+         transform="translate(-55,-14)">
+        <path
+           d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+           id="path1889"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+        <path
+           d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+           id="path1891"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+        <path
+           d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+           id="path1893"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+        <path
+           d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+           id="path1895"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+      </g>
+    </g>
+    <path
+       id="rect1994"
+       style="opacity:1;fill:#fdbc4b;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round"
+       d="m 154.5,113 c -0.277,0 -0.5,0.223 -0.5,0.5 v 4 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 v -4 c 0,-0.277 -0.223,-0.5 -0.5,-0.5 z m 0,6 a 0.5,0.5 0 0 0 -0.5,0.5 0.5,0.5 0 0 0 0.5,0.5 0.5,0.5 0 0 0 0.5,-0.5 0.5,0.5 0 0 0 -0.5,-0.5 z" />
+  </g>
+  <g
+     id="network-wireless-80-limited"
+     transform="translate(-155.00473,40.49365)">
+    <g
+       id="g1914"
+       transform="translate(24,65)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1902"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g1912"
+         transform="translate(-55,-14)">
+        <path
+           d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+           id="path1904"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+           id="path1906"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+        <path
+           d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+           id="path1908"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+        <path
+           d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+           id="path1910"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+      </g>
+    </g>
+    <path
+       id="path12166"
+       style="opacity:1;fill:#fdbc4b;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round"
+       d="m 178.5,113 c -0.277,0 -0.5,0.223 -0.5,0.5 v 4 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 v -4 c 0,-0.277 -0.223,-0.5 -0.5,-0.5 z m 0,6 a 0.5,0.5 0 0 0 -0.5,0.5 0.5,0.5 0 0 0 0.5,0.5 0.5,0.5 0 0 0 0.5,-0.5 0.5,0.5 0 0 0 -0.5,-0.5 z" />
+  </g>
+  <g
+     id="network-wireless-60-limited"
+     transform="translate(-155.00473,40.49365)">
+    <g
+       id="g1928"
+       transform="translate(50.00195,65)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1916"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g1926"
+         transform="translate(-55,-14)">
+        <path
+           d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+           id="path1918"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+           id="path1920"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.65" />
+        <path
+           d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+           id="path1922"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+        <path
+           d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+           id="path1924"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+      </g>
+    </g>
+    <path
+       id="path12168"
+       style="opacity:1;fill:#fdbc4b;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round"
+       d="m 204.5,113 c -0.277,0 -0.5,0.223 -0.5,0.5 v 4 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 v -4 c 0,-0.277 -0.223,-0.5 -0.5,-0.5 z m 0,6 a 0.5,0.5 0 0 0 -0.5,0.5 0.5,0.5 0 0 0 0.5,0.5 0.5,0.5 0 0 0 0.5,-0.5 0.5,0.5 0 0 0 -0.5,-0.5 z" />
+  </g>
+  <g
+     id="network-wireless-40-limited"
+     transform="translate(-155.00473,40.49365)">
+    <g
+       id="g1942"
+       transform="translate(73.997223,65)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1930"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g1940"
+         transform="translate(-55,-14)">
+        <path
+           d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+           id="path1932"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+           id="path1934"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+           id="path1936"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.65" />
+        <path
+           d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+           id="path1938"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+      </g>
+    </g>
+    <path
+       id="path12170"
+       style="opacity:1;fill:#fdbc4b;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round"
+       d="m 228.5,113 c -0.277,0 -0.5,0.223 -0.5,0.5 v 4 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 v -4 c 0,-0.277 -0.223,-0.5 -0.5,-0.5 z m 0,6 a 0.5,0.5 0 0 0 -0.5,0.5 0.5,0.5 0 0 0 0.5,0.5 0.5,0.5 0 0 0 0.5,-0.5 0.5,0.5 0 0 0 -0.5,-0.5 z" />
+  </g>
+  <g
+     id="network-wireless-20-limited"
+     transform="translate(-155.00473,40.49365)">
+    <g
+       id="g1956"
+       transform="translate(99.00195,65)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1944"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g1954"
+         transform="translate(-55,-14)">
+        <path
+           d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+           id="path1946"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+           id="path1948"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+           id="path1950"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+           id="path1952"
+           fill="currentColor"
+           class="ColorScheme-Text" />
+      </g>
+    </g>
+    <path
+       id="path12172"
+       style="opacity:1;fill:#fdbc4b;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round"
+       d="m 253.5,113 c -0.277,0 -0.5,0.223 -0.5,0.5 v 4 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 v -4 c 0,-0.277 -0.223,-0.5 -0.5,-0.5 z m 0,6 a 0.5,0.5 0 0 0 -0.5,0.5 0.5,0.5 0 0 0 0.5,0.5 0.5,0.5 0 0 0 0.5,-0.5 0.5,0.5 0 0 0 -0.5,-0.5 z" />
+  </g>
+  <g
+     id="network-wireless-0-limited"
+     transform="translate(-155.00473,40.49365)">
+    <g
+       id="g1970"
+       transform="translate(124.00195,65)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1958"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g1968"
+         transform="translate(-55,-14)">
+        <path
+           d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+           id="path1960"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+           id="path1962"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+           id="path1964"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+        <path
+           d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+           id="path1966"
+           fill="currentColor"
+           class="ColorScheme-Text"
+           style="opacity:0.35" />
+      </g>
+    </g>
+    <path
+       id="path12174"
+       style="opacity:1;fill:#fdbc4b;fill-opacity:1;stroke-linecap:round;stroke-linejoin:round"
+       d="m 278.5,113 c -0.277,0 -0.5,0.223 -0.5,0.5 v 4 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 v -4 c 0,-0.277 -0.223,-0.5 -0.5,-0.5 z m 0,6 a 0.5,0.5 0 0 0 -0.5,0.5 0.5,0.5 0 0 0 0.5,0.5 0.5,0.5 0 0 0 0.5,-0.5 0.5,0.5 0 0 0 -0.5,-0.5 z" />
+  </g>
+  <g
+     id="network-wireless-off"
+     transform="translate(-190,38.49365)">
+    <g
+       id="g12246"
+       transform="translate(-55,-14)">
+      <g
+         id="g13296">
+        <rect
+           style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect12236"
+           width="22"
+           height="22"
+           x="134.00278"
+           y="38"
+           rx="0"
+           ry="0"
+           transform="translate(55,14)" />
+        <path
+           id="path12238"
+           class="ColorScheme-Text"
+           d="m -52.421875,169.07422 c -0.12781,0 -0.255581,0.0505 -0.353516,0.14844 -0.195868,0.19587 -0.195868,0.51116 0,0.70703 l 3.236329,3.23633 c -1.319966,0.71976 -2.470941,1.75197 -3.333985,3.0371 a 0.5,0.5 0 0 0 0.136719,0.69532 0.5,0.5 0 0 0 0.695312,-0.13672 c 0.829452,-1.23512 1.953704,-2.20691 3.244141,-2.85352 l 1.517578,1.51758 c -1.414353,0.5346 -2.624336,1.5513 -3.382812,2.91406 a 0.5,0.5 0 0 0 0.195312,0.67969 0.5,0.5 0 0 0 0.679688,-0.19531 c 0.719229,-1.29225 1.91566,-2.21583 3.298828,-2.60938 l 1.796875,1.79688 C -44.793607,178.00379 -44.89639,178.00002 -45,178 c -1.55078,0.001 -2.964264,0.90182 -3.621094,2.30664 a 0.5,0.5 0 0 0 0.242188,0.66406 0.5,0.5 0 0 0 0.664062,-0.24218 C -47.221344,179.67303 -46.16515,179.00086 -45,179 c 1.16577,2.1e-4 2.223027,0.67248 2.716797,1.72852 a 0.5,0.5 0 0 0 0.568359,0.25976 l 3.789063,3.78906 c 0.195869,0.19587 0.511162,0.19587 0.707031,0 0.195868,-0.19586 0.195868,-0.51116 0,-0.70703 l -8.060547,-8.06054 h -0.002 l -0.894531,-0.89649 -1.628907,-1.62695 -0.77539,-0.77539 -3.488281,-3.48828 c -0.09793,-0.0979 -0.225706,-0.14844 -0.353516,-0.14844 z M -45,172 c -0.864621,0.001 -1.711857,0.12561 -2.525391,0.35156 l 0.826172,0.82617 c 0.553785,-0.114 1.122174,-0.17681 1.699219,-0.17773 2.82876,4.5e-4 5.471271,1.4072 7.050781,3.75391 a 0.5,0.5 0 0 0 0.69336,0.13476 0.5,0.5 0 0 0 0.134765,-0.69336 C -38.885764,173.57353 -41.83965,172.00051 -45,172 Z m 0.126953,3.00391 1.150391,1.14843 c 1.475861,0.35308 2.762168,1.30579 3.521484,2.66407 a 0.5,0.5 0 0 0 0.679688,0.1914 0.5,0.5 0 0 0 0.191406,-0.67969 c -1.127178,-2.01632 -3.23972,-3.27817 -5.542969,-3.32421 z M -45,181 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z"
+           transform="translate(245,-114)"
+           fill="currentColor" />
+      </g>
+    </g>
+  </g>
+  <g
+     id="network-wireless-disconnected"
+     transform="translate(0,-89.506348)">
+    <g
+       id="g13310"
+       transform="translate(-191,157)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect13298"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g13308"
+         transform="translate(-55,-14)">
+        <path
+           id="path13300"
+           class="ColorScheme-Text"
+           d="m -46,201 c -3.15899,0.005 -6.111887,1.58062 -7.873047,4.20312 a 0.5,0.5 0 0 0 0.136719,0.69532 0.5,0.5 0 0 0 0.695312,-0.13672 C -51.464636,203.41437 -48.82754,202.00453 -46,202 c 2.82876,4.5e-4 5.471271,1.4072 7.050781,3.75391 a 0.5,0.5 0 0 0 0.69336,0.13476 0.5,0.5 0 0 0 0.134765,-0.69336 C -39.885764,202.57353 -42.83965,201.00051 -46,201 Z m -0.002,3 c -2.35092,0.007 -4.516856,1.28566 -5.660156,3.33984 a 0.5,0.5 0 0 0 0.195312,0.67969 0.5,0.5 0 0 0 0.679688,-0.19531 C -49.819249,206.08526 -47.99003,205.00666 -46,205 c 1.376698,6.5e-4 2.67831,0.51462 3.671875,1.40625 a 4.5,4.5 0 0 1 1.076172,-0.33984 C -42.464927,204.76678 -44.177203,204.00086 -46,204 a 0.50005,0.50005 0 0 0 -0.002,0 z m 0.002,3 c -1.55078,0.001 -2.964264,0.90182 -3.621094,2.30664 a 0.5,0.5 0 0 0 0.242188,0.66406 0.5,0.5 0 0 0 0.664062,-0.24218 C -48.221344,208.67303 -47.16515,208.00086 -46,208 c 0.548421,1e-4 1.072369,0.15042 1.525391,0.41797 a 4.5,4.5 0 0 1 0.550781,-0.83399 C -44.538117,207.21037 -45.252807,207.00013 -46,207 Z m 0,3 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z"
+           transform="translate(246,-143)"
+           fill="currentColor" />
+      </g>
+    </g>
+    <path
+       id="path13334"
+       d="m -40.5,207 a 3.5,3.5 0 0 0 -3.5,3.5 3.5,3.5 0 0 0 3.5,3.5 3.5,3.5 0 0 0 3.5,-3.5 3.5,3.5 0 0 0 -3.5,-3.5 z m -1.414062,1.58594 c 0.127808,0 0.255581,0.0486 0.353515,0.14648 l 1.060547,1.06055 1.060547,-1.06055 c 0.195868,-0.19587 0.511163,-0.19587 0.707031,0 0.195869,0.19587 0.195869,0.51116 0,0.70703 l -1.060547,1.06055 1.060547,1.06055 c 0.195869,0.19587 0.195869,0.51116 0,0.70703 -0.195868,0.19587 -0.511163,0.19587 -0.707031,0 L -40.5,211.20703 l -1.060547,1.06055 c -0.195868,0.19587 -0.511163,0.19587 -0.707031,0 -0.195869,-0.19587 -0.195869,-0.51116 0,-0.70703 l 1.060547,-1.06055 -1.060547,-1.06055 c -0.195869,-0.19587 -0.195869,-0.51116 0,-0.70703 0.09793,-0.0979 0.225706,-0.14648 0.353516,-0.14648 z"
+       style="fill:#ff8080" />
+  </g>
+  <g
+     id="network-wireless-available"
+     transform="translate(0,-89.506348)">
+    <path
+       style="color:#000000;fill:#ffc850;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
+       d="m -68.23437,177.0137 a 2,2 0 0 0 -1.7676,1.8965 2,2 0 0 0 0,0.0898 h 1 a 1,1 0 0 1 0.88281,-0.99414 h 0.11524 v -0.99219 h -0.23047 z m 0.23242,0.002 v 1 a 1,1 0 0 1 0.99414,0.88281 v 0.11523 h 0.0059 a 1,1 0 0 1 -0.88281,0.99414 L -68,180.00783 v -0.008 a 2,2 0 0 0 -0.19922,0.002 2,2 0 0 0 -0.80078,0.2187 v -0.20683 h -0.002 v 2 h 1 V 181 h 0.23247 a 2,2 0 0 0 1.7676,-1.8965 2,2 0 0 0 0,-0.0898 h -0.01367 v -0.23047 a 2,2 0 0 0 -1.8965,-1.7676 2,2 0 0 0 -0.08984,0 z M -69,183 v 1 h 1 v -1 z"
+       id="path26568" />
+    <g
+       id="g26484"
+       transform="translate(-220,128)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect26472"
+         width="22"
+         height="22"
+         x="134.00278"
+         y="38"
+         rx="0"
+         ry="0" />
+      <g
+         id="g26482"
+         transform="translate(-55,-14)">
+        <path
+           id="path26474"
+           class="ColorScheme-Text"
+           d="m -75,172 c -3.15899,0.005 -6.111887,1.58062 -7.873047,4.20312 -0.154889,0.22963 -0.09358,0.54143 0.136719,0.69532 0.229632,0.15488 0.541418,0.0936 0.695312,-0.13672 1.57638,-2.34735 4.213476,-3.75719 7.041016,-3.76172 2.730597,4.3e-4 5.287918,1.31191 6.882812,3.51367 0.357418,-0.0238 0.740369,0.0297 1.031298,0.17583 0.07644,-0.15935 0.06307,-0.34722 -0.03516,-0.49414 C -68.885764,173.57353 -71.83965,172.00051 -75,172 Z m -0.002,3 c -2.35092,0.007 -4.516856,1.28566 -5.660156,3.33984 -0.133795,0.24162 -0.04634,0.54596 0.195312,0.67969 0.24162,0.13379 0.545953,0.0463 0.679688,-0.19531 0.96786,-1.73896 2.797079,-2.81756 4.787109,-2.82422 1.839606,8.7e-4 3.544744,0.91983 4.560547,2.42969 0.08802,-0.37469 0.263157,-0.71599 0.5,-1.00586 C -71.160097,175.90703 -73.015103,175.00094 -75,175 Z m 0.002,3 c -1.55078,0.001 -2.964264,0.90182 -3.621094,2.30664 -0.116387,0.25026 -0.008,0.54749 0.242188,0.66406 0.250257,0.11639 0.547488,0.008 0.664062,-0.24218 0.4935,-1.05549 1.549694,-1.72766 2.714844,-1.72852 1.16577,2.1e-4 2.223027,0.67248 2.716797,1.72852 0.116574,0.25017 0.413805,0.35857 0.664062,0.24218 0.250172,-0.11657 0.358575,-0.4138 0.242188,-0.66406 C -72.034133,178.9011 -73.44841,178.00028 -75,178 Z m 0,3 c -0.552285,0 -1,0.44772 -1,1 0,0.55228 0.447715,1 1,1 0.552285,0 1,-0.44772 1,-1 0,-0.55228 -0.447715,-1 -1,-1 z"
+           transform="translate(275,-114)"
+           fill="currentColor" />
+      </g>
+    </g>
+  </g>
+  <g
+     id="network-wireless-on"
+     transform="translate(-252.93475,38.49365)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect26992"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g27002"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path26994"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path26996"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path26998"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path27000"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-connected-100"
+     transform="translate(-155.00473,40)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect27110"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g27120"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path27112"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path27114"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path27116"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path27118"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-connected-80"
+     transform="translate(-131.00473,40)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect27124"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g27134"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path27126"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path27128"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path27130"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path27132"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-connected-60"
+     transform="translate(-105.00278,40)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect27138"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g27148"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path27140"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path27142"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.65" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path27144"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path27146"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-connected-40"
+     transform="translate(-81.007507,40)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect27152"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g27162"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path27154"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path27156"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path27158"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.65" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path27160"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-connected-20"
+     transform="translate(-56.002777,40)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect27166"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g27176"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path27168"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path27170"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path27172"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path27174"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wireless-connected-00"
+     transform="translate(-31.002777,40)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.733333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect27180"
+       width="22"
+       height="22"
+       x="134.00278"
+       y="38"
+       rx="0"
+       ry="0" />
+    <g
+       id="g27190"
+       transform="translate(-55,-14)">
+      <path
+         d="m 200,58 c -3.15899,0.0051 -6.11189,1.580622 -7.87305,4.203125 a 0.5,0.5 0 0 0 0.13672,0.695312 0.5,0.5 0 0 0 0.69531,-0.136718 C 194.53536,60.414368 197.17246,59.004534 200,59 c 2.82876,4.55e-4 5.47127,1.4072 7.05078,3.753906 a 0.5,0.5 0 0 0 0.69336,0.134766 0.5,0.5 0 0 0 0.13477,-0.69336 C 206.11424,59.573526 203.16035,58.000509 200,58 Z"
+         id="path27182"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 199.99805,61 c -2.35092,0.007 -4.51686,1.285664 -5.66016,3.339844 a 0.5,0.5 0 0 0 0.19531,0.679687 0.5,0.5 0 0 0 0.67969,-0.195312 C 196.18075,63.085261 198.00997,62.00666 200,62 c 1.99213,9.4e-4 3.82675,1.077539 4.79883,2.816406 a 0.5,0.5 0 0 0 0.67969,0.191406 0.5,0.5 0 0 0 0.1914,-0.679687 C 204.52202,62.274726 202.35247,61.00111 200,61 a 0.50005,0.50005 0 0 0 -0.002,0 z"
+         id="path27184"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 200,64 c -1.55078,0.0011 -2.96426,0.901825 -3.62109,2.306641 a 0.5,0.5 0 0 0 0.24218,0.664062 0.5,0.5 0 0 0 0.66407,-0.242187 C 197.77866,65.673029 198.83485,65.000858 200,65 c 1.16577,2.12e-4 2.22303,0.672478 2.7168,1.728516 a 0.5,0.5 0 0 0 0.66406,0.242187 0.5,0.5 0 0 0 0.24219,-0.664062 C 202.96587,64.901099 201.55159,64.000282 200,64 Z"
+         id="path27186"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+      <path
+         d="m 201,68 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z"
+         id="path27188"
+         fill="currentColor"
+         class="ColorScheme-Text"
+         style="opacity:0.35" />
+    </g>
+  </g>
+  <g
+     id="22-22-network-vpn">
+    <rect
+       id="rect6813"
+       x="238"
+       y="119.00002"
+       width="22"
+       height="22"
+       fill="none" />
+    <path
+       d="m 248.72265,122.08399 c 0.16795,-0.11196 0.38675,-0.11196 0.55475,0 1.9381,1.29213 4.0343,2.09833 6.2933,2.42106 0.2463,0.0352 0.4293,0.24614 0.4293,0.49497 v 4.5 c 0,3.8913 -2.307,6.7307 -6.8205,8.4667 -0.1155,0.0444 -0.24345,0.0444 -0.35899,0 -4.51352,-1.736 -6.82051,-4.5754 -6.82051,-8.4667 v -4.5 c 0,-0.24883 0.18296,-0.45979 0.42929,-0.49497 2.25904,-0.32273 4.35517,-1.12893 6.29336,-2.42106 z m -0.12351,1.26186 c -1.74639,1.05023 -3.61373,1.74472 -5.59914,2.08204 v 4.07213 c 0,3.392 1.96795,5.8634 6,7.4632 4.0321,-1.5998 6,-4.0712 6,-7.4632 v -4.07213 c -1.9854,-0.33732 -3.8527,-1.03181 -5.5991,-2.08204 L 249,123.09717 Z"
+       fill="currentColor"
+       id="path28247"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="22-22-network-wired-activated"
+     transform="translate(202,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect7157"
+       width="22"
+       height="22"
+       x="-202"
+       y="-10" />
+    <g
+       id="g9567"
+       transform="translate(-25,1)">
+      <path
+         id="rect7220"
+         d="M 15 4 C 14.446 4 14 4.446 14 5 L 14 10 C 14 10.554 14.446 11 15 11 L 16 11 L 16 19.445312 C 16 19.75309 16.223 20 16.5 20 C 16.777 20 17 19.75309 17 19.445312 L 17 11 L 18 11 C 18.554 11 19 10.554 19 10 L 19 5 C 19 4.446 18.554 4 18 4 L 15 4 z M 5 5 C 3.892 5 3 5.892 3 7 L 3 15 C 3 16.108 3.892 17 5 17 L 8 17 L 8 19 L 6.5 19 C 6.223 19 6 19.223 6 19.5 C 6 19.777 6.223 20 6.5 20 L 14.5 20 C 14.777 20 15 19.777 15 19.5 C 15 19.223 14.777 19 14.5 19 L 14 19 L 14 17 L 14.5 17 C 14.777 17 15 16.777 15 16.5 C 15 16.223 14.777 16 14.5 16 L 11.5 16 L 5 16 C 4.446 16 4 15.554 4 15 L 4 7 C 4 6.446 4.446 6 5 6 L 9.5 6 L 12.5 6 C 12.777 6 13 5.777 13 5.5 C 13 5.223 12.777 5 12.5 5 L 9.5 5 L 5 5 z M 15 5 L 18 5 L 18 6 L 15 6 L 15 5 z M 15 7 L 18 7 L 18 10 L 15 10 L 15 7 z M 9 17 L 11.5 17 L 13 17 L 13 19 L 9 19 L 9 17 z "
+         transform="translate(-177,-11)"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="network-wired-activated-locked"
+     transform="translate(128,-44)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect13290"
+       width="22"
+       height="22"
+       x="-106"
+       y="44" />
+    <path
+       id="path13292"
+       d="M 37 4 C 36.446 4 36 4.446 36 5 L 36 10 C 36 10.554 36.446 11 37 11 L 38 11 L 38 13.5 C 38 13.777 38.223 14 38.5 14 C 38.777 14 39 13.777 39 13.5 L 39 11 L 40 11 C 40.554 11 41 10.554 41 10 L 41 5 C 41 4.446 40.554 4 40 4 L 37 4 z M 27 5 C 25.892 5 25 5.892 25 7 L 25 15 C 25 16.108 25.892 17 27 17 L 30 17 L 30 19 L 28.5 19 C 28.223 19 28 19.223 28 19.5 C 28 19.777 28.223 20 28.5 20 L 36.5 20 C 36.777 20 37 19.777 37 19.5 C 37 19.223 36.777 19 36.5 19 L 36 19 L 36 17 L 36.5 17 C 36.777 17 37 16.777 37 16.5 C 37 16.223 36.777 16 36.5 16 L 33.5 16 L 27 16 C 26.446 16 26 15.554 26 15 L 26 7 C 26 6.446 26.446 6 27 6 L 31.5 6 L 34.5 6 C 34.777 6 35 5.777 35 5.5 C 35 5.223 34.777 5 34.5 5 L 31.5 5 L 27 5 z M 37 5 L 40 5 L 40 6 L 37 6 L 37 5 z M 37 7 L 40 7 L 40 10 L 37 10 L 37 7 z M 41 14 C 39.892 14 39 14.892 39 16 L 39 17 L 38 17 L 38 20 L 44 20 L 44 17 L 43 17 L 43 16 C 43 14.892 42.108 14 41 14 z M 41 15 C 41.554 15 42 15.446 42 16 L 42 17 L 40 17 L 40 16 C 40 15.446 40.446 15 41 15 z M 31 17 L 33.5 17 L 35 17 L 35 19 L 31 19 L 31 17 z M 39 18 L 43 18 L 43 19 L 39 19 L 39 18 z "
+       transform="translate(-128,44)"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wired-activated-limited"
+     transform="translate(142,-45)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect14232"
+       width="22"
+       height="22"
+       x="-98"
+       y="45" />
+    <path
+       id="path14234"
+       d="M 59 4 C 58.446 4 58 4.446 58 5 L 58 10 C 58 10.554 58.446 11 59 11 L 60 11 L 60 14.5 C 60 14.777 60.223 15 60.5 15 C 60.777 15 61 14.777 61 14.5 L 61 11 L 62 11 C 62.554 11 63 10.554 63 10 L 63 5 C 63 4.446 62.554 4 62 4 L 59 4 z M 49 5 C 47.892 5 47 5.892 47 7 L 47 15 C 47 16.108 47.892 17 49 17 L 52 17 L 52 19 L 50.5 19 C 50.223 19 50 19.223 50 19.5 C 50 19.777 50.223 20 50.5 20 L 58.5 20 C 58.777 20 59 19.777 59 19.5 C 59 19.223 58.777 19 58.5 19 L 58 19 L 58 17 L 58.5 17 C 58.777 17 59 16.777 59 16.5 C 59 16.223 58.777 16 58.5 16 L 55.5 16 L 49 16 C 48.446 16 48 15.554 48 15 L 48 7 C 48 6.446 48.446 6 49 6 L 53.5 6 L 56.5 6 C 56.777 6 57 5.777 57 5.5 C 57 5.223 56.777 5 56.5 5 L 53.5 5 L 49 5 z M 59 5 L 62 5 L 62 6 L 59 6 L 59 5 z M 59 7 L 62 7 L 62 10 L 59 10 L 59 7 z M 53 17 L 55.5 17 L 57 17 L 57 19 L 53 19 L 53 17 z "
+       transform="translate(-142,45)"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+    <path
+       style="fill:#ffc850;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -79,60 -3,5 h 6 z m 0,2 1.19922,2 h -2.39844 z"
+       id="path14321"
+       inkscape:connector-curvature="0" />
+  </g>
+  <g
+     id="network-wired-available"
+     transform="translate(180,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect15578"
+       width="22"
+       height="22"
+       x="-202"
+       y="-10" />
+    <g
+       id="g15598"
+       transform="translate(-25,1)">
+      <path
+         id="path15580"
+         d="M -17 5 C -18.108 5 -19 5.892 -19 7 L -19 15 C -19 16.108 -18.108 17 -17 17 L -14 17 L -14 19 L -15.5 19 C -15.777 19 -16 19.223 -16 19.5 C -16 19.777 -15.777 20 -15.5 20 L -7.5 20 C -7.223 20 -7 19.777 -7 19.5 C -7 19.223 -7.223 19 -7.5 19 L -8 19 L -8 17 L -7.5 17 C -7.223 17 -7 16.777 -7 16.5 C -7 16.223 -7.223 16 -7.5 16 L -10.5 16 L -17 16 C -17.554 16 -18 15.554 -18 15 L -18 7 C -18 6.446 -17.554 6 -17 6 L -12.5 6 L -9.5 6 C -9.223 6 -9 5.777 -9 5.5 C -9 5.223 -9.223 5 -9.5 5 L -12.5 5 L -17 5 z M -13 17 L -10.5 17 L -9 17 L -9 19 L -13 19 L -13 17 z "
+         transform="translate(-155,-11)"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+      <path
+         id="path15588"
+         style="fill:#3278ff;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+         d="m -162,-7 c -0.554,0 -1,0.446 -1,1 v 5 c 0,0.554 0.446,1 1,1 h 3 c 0.554,0 1,-0.446 1,-1 v -5 c 0,-0.554 -0.446,-1 -1,-1 z m 0,1 h 3 v 5 h -3 z" />
+      <rect
+         style="fill:#3278ff;fill-opacity:1;stroke:none;stroke-width:2.10819;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+         id="rect15590"
+         width="1"
+         height="10"
+         x="-161"
+         y="-1"
+         ry="0.55555558" />
+      <rect
+         style="fill:#3278ff;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+         id="rect15592"
+         width="3"
+         height="1"
+         x="-162"
+         y="-5" />
+    </g>
+  </g>
+  <g
+     id="network-unavailable"
+     transform="translate(80,-24)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect18612"
+       width="22"
+       height="22"
+       x="-124"
+       y="24" />
+    <path
+       id="path18614"
+       d="M -29 4 C -29.554 4 -30 4.446 -30 5 L -30 10 C -30 10.554 -29.554 11 -29 11 L -28 11 L -28 12.5 C -28 12.777 -27.777 13 -27.5 13 C -27.223 13 -27 12.777 -27 12.5 L -27 11 L -26 11 C -25.446 11 -25 10.554 -25 10 L -25 5 C -25 4.446 -25.446 4 -26 4 L -29 4 z M -39 5 C -40.108 5 -41 5.892 -41 7 L -41 15 C -41 16.108 -40.108 17 -39 17 L -36 17 L -36 19 L -37.5 19 C -37.777 19 -38 19.223 -38 19.5 C -38 19.777 -37.777 20 -37.5 20 L -29.5 20 C -29.223 20 -29 19.777 -29 19.5 C -29 19.223 -29.223 19 -29.5 19 L -30 19 L -30 17 L -29.5 17 C -29.223 17 -29 16.777 -29 16.5 C -29 16.223 -29.223 16 -29.5 16 L -32.5 16 L -39 16 C -39.554 16 -40 15.554 -40 15 L -40 7 C -40 6.446 -39.554 6 -39 6 L -34.5 6 L -31.5 6 C -31.223 6 -31 5.777 -31 5.5 C -31 5.223 -31.223 5 -31.5 5 L -34.5 5 L -39 5 z M -29 5 L -26 5 L -26 6 L -29 6 L -29 5 z M -29 7 L -26 7 L -26 10 L -27.5 10 L -29 10 L -29 7 z M -35 17 L -32.5 17 L -31 17 L -31 19 L -35 19 L -35 17 z "
+       transform="translate(-80,24)"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+    <path
+       id="path18701"
+       d="M -107.15155,38 -108,38.848437 -105.84844,41 -108,43.151563 -107.15155,44 -104.99999,41.848436 -102.84845,44 -102,43.151563 -104.15156,41 -102,38.848437 -102.84845,38 l -2.15154,2.151563 z"
+       class="ColorScheme-NegativeText"
+       style="color:#e74c3c;fill:#ff3232;fill-opacity:1;stroke:none;stroke-width:1.2"
+       inkscape:connector-curvature="0" />
+  </g>
+  <g
+     id="network-wired"
+     transform="translate(312,10)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect20718"
+       width="22"
+       height="22"
+       x="-202"
+       y="-10" />
+    <g
+       id="g20738"
+       transform="translate(-25,1)">
+      <path
+         id="path20720"
+         d="M 125 4 C 124.446 4 124 4.446 124 5 L 124 10 C 124 10.554 124.446 11 125 11 L 126 11 L 126 19.445312 C 126 19.75309 126.223 20 126.5 20 C 126.777 20 127 19.75309 127 19.445312 L 127 11 L 128 11 C 128.554 11 129 10.554 129 10 L 129 5 C 129 4.446 128.554 4 128 4 L 125 4 z M 115 5 C 113.892 5 113 5.892 113 7 L 113 15 C 113 16.108 113.892 17 115 17 L 118 17 L 118 19 L 116.5 19 C 116.223 19 116 19.223 116 19.5 C 116 19.777 116.223 20 116.5 20 L 124.5 20 C 124.777 20 125 19.777 125 19.5 C 125 19.223 124.777 19 124.5 19 L 124 19 L 124 17 L 124.5 17 C 124.777 17 125 16.777 125 16.5 C 125 16.223 124.777 16 124.5 16 L 121.5 16 L 115 16 C 114.446 16 114 15.554 114 15 L 114 7 C 114 6.446 114.446 6 115 6 L 119.5 6 L 122.5 6 C 122.777 6 123 5.777 123 5.5 C 123 5.223 122.777 5 122.5 5 L 119.5 5 L 115 5 z M 125 5 L 128 5 L 128 6 L 125 6 L 125 5 z M 125 7 L 128 7 L 128 10 L 126.5 10 L 125 10 L 125 7 z M 119 17 L 121.5 17 L 123 17 L 123 19 L 119 19 L 119 17 z "
+         transform="translate(-287,-11)"
+         fill="currentColor"
+         class="ColorScheme-Text" />
+    </g>
+  </g>
+  <g
+     id="flightmode-on">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect4528-6"
+       width="22"
+       height="22"
+       x="-66"
+       y="-1.3322676e-15" />
+    <path
+       d="m -56.21803,9.78958 -0.68508,-5.48335 c -0.07961,-0.63685 0.37212,-1.21765 1.00897,-1.29726 l 0.07193,-0.0067 0.16819,-0.0023 c 0.59595,0 1.13542,0.35279 1.37422,0.89879 l 2.512,5.7423 2.752,-0.09084 c 1.0278,-0.03426 1.8965,0.73305 2.0045,1.73942 l 0.0102,0.14534 L -47,11.5 c 0,1.0774 -0.8734,1.9508 -1.9592,1.9508 l -2.8076,-0.0928 -2.513,5.7432 C -54.5186,19.6472 -55.05807,20 -55.65402,20 H -55.75 c -0.6418,0 -1.16209,-0.5203 -1.16209,-1.1621 0,-0.0482 0.003,-0.0963 0.009,-0.1441 l 0.6851,-5.4844 -2.14236,-0.0716 -0.95743,1.6761 c -0.24242,0.4243 -0.69357,0.6861 -1.18219,0.6861 -0.55228,0 -1,-0.4477 -1,-1 v -1.4664 l -0.16125,-0.0121 C -62.41891,12.9252 -63,12.2786 -63,11.5 c 0,-0.77859 0.58109,-1.42517 1.33792,-1.52149 L -61.5,9.96635 V 8.5 c 0,-0.55228 0.44772,-1 1,-1 0.48862,0 0.93977,0.26181 1.18218,0.68603 l 0.95737,1.67518 z M -55.65402,4 -55.7701,4.0013 c -0.08883,0.01111 -0.15184,0.09211 -0.14073,0.18097 l 0.82087,6.5702 -3.83959,0.12837 -1.2565,-2.1986 C -60.25043,8.56953 -60.37024,8.5 -60.5,8.5 v 2.43165 l -0.9839,0.03476 C -61.77167,10.97601 -62,11.21206 -62,11.5 c 0,0.2879 0.22833,0.524 0.5161,0.5336 L -60.5,12.0664 V 14.5 l 0.0763,-0.0081 c 0.0992,-0.0214 0.18614,-0.0839 0.23761,-0.174 l 1.25647,-2.1997 3.83964,0.1284 -0.82211,6.5913 c 0,0.0895 0.07257,0.1621 0.16209,0.1621 h 0.09598 c 0.19865,0 0.37846,-0.1176 0.45809,-0.2996 l 2.78473,-6.3644 3.4604,0.1148 C -48.4257,12.4508 -48,12.0251 -48,11.5 l -5e-4,-0.03168 c -0.0175,-0.52484 -0.4572,-0.93612 -0.9822,-0.91862 l -3.4295,0.11321 -2.78374,-6.36332 C -55.27556,4.1176 -55.45537,4 -55.65402,4 Z"
+       id="path1647"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="flightmode-off"
+     transform="translate(-22)"
+     style="opacity:0.35">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect5622"
+       width="22"
+       height="22"
+       x="-66"
+       y="-1.3322676e-15" />
+    <path
+       d="m -56.21803,9.78958 -0.68508,-5.48335 c -0.07961,-0.63685 0.37212,-1.21765 1.00897,-1.29726 l 0.07193,-0.0067 0.16819,-0.0023 c 0.59595,0 1.13542,0.35279 1.37422,0.89879 l 2.512,5.7423 2.752,-0.09084 c 1.0278,-0.03426 1.8965,0.73305 2.0045,1.73942 l 0.0102,0.14534 L -47,11.5 c 0,1.0774 -0.8734,1.9508 -1.9592,1.9508 l -2.8076,-0.0928 -2.513,5.7432 C -54.5186,19.6472 -55.05807,20 -55.65402,20 H -55.75 c -0.6418,0 -1.16209,-0.5203 -1.16209,-1.1621 0,-0.0482 0.003,-0.0963 0.009,-0.1441 l 0.6851,-5.4844 -2.14236,-0.0716 -0.95743,1.6761 c -0.24242,0.4243 -0.69357,0.6861 -1.18219,0.6861 -0.55228,0 -1,-0.4477 -1,-1 v -1.4664 l -0.16125,-0.0121 C -62.41891,12.9252 -63,12.2786 -63,11.5 c 0,-0.77859 0.58109,-1.42517 1.33792,-1.52149 L -61.5,9.96635 V 8.5 c 0,-0.55228 0.44772,-1 1,-1 0.48862,0 0.93977,0.26181 1.18218,0.68603 l 0.95737,1.67518 z M -55.65402,4 -55.7701,4.0013 c -0.08883,0.01111 -0.15184,0.09211 -0.14073,0.18097 l 0.82087,6.5702 -3.83959,0.12837 -1.2565,-2.1986 C -60.25043,8.56953 -60.37024,8.5 -60.5,8.5 v 2.43165 l -0.9839,0.03476 C -61.77167,10.97601 -62,11.21206 -62,11.5 c 0,0.2879 0.22833,0.524 0.5161,0.5336 L -60.5,12.0664 V 14.5 l 0.0763,-0.0081 c 0.0992,-0.0214 0.18614,-0.0839 0.23761,-0.174 l 1.25647,-2.1997 3.83964,0.1284 -0.82211,6.5913 c 0,0.0895 0.07257,0.1621 0.16209,0.1621 h 0.09598 c 0.19865,0 0.37846,-0.1176 0.45809,-0.2996 l 2.78473,-6.3644 3.4604,0.1148 C -48.4257,12.4508 -48,12.0251 -48,11.5 l -5e-4,-0.03168 c -0.0175,-0.52484 -0.4572,-0.93612 -0.9822,-0.91862 l -3.4295,0.11321 -2.78374,-6.36332 C -55.27556,4.1176 -55.45537,4 -55.65402,4 Z"
+       id="path5624"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-flightmode-off"
+     transform="translate(-66)"
+     style="opacity:0.35">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect6556"
+       width="22"
+       height="22"
+       x="-66"
+       y="-1.3322676e-15" />
+    <path
+       d="m -56.21803,9.78958 -0.68508,-5.48335 c -0.07961,-0.63685 0.37212,-1.21765 1.00897,-1.29726 l 0.07193,-0.0067 0.16819,-0.0023 c 0.59595,0 1.13542,0.35279 1.37422,0.89879 l 2.512,5.7423 2.752,-0.09084 c 1.0278,-0.03426 1.8965,0.73305 2.0045,1.73942 l 0.0102,0.14534 L -47,11.5 c 0,1.0774 -0.8734,1.9508 -1.9592,1.9508 l -2.8076,-0.0928 -2.513,5.7432 C -54.5186,19.6472 -55.05807,20 -55.65402,20 H -55.75 c -0.6418,0 -1.16209,-0.5203 -1.16209,-1.1621 0,-0.0482 0.003,-0.0963 0.009,-0.1441 l 0.6851,-5.4844 -2.14236,-0.0716 -0.95743,1.6761 c -0.24242,0.4243 -0.69357,0.6861 -1.18219,0.6861 -0.55228,0 -1,-0.4477 -1,-1 v -1.4664 l -0.16125,-0.0121 C -62.41891,12.9252 -63,12.2786 -63,11.5 c 0,-0.77859 0.58109,-1.42517 1.33792,-1.52149 L -61.5,9.96635 V 8.5 c 0,-0.55228 0.44772,-1 1,-1 0.48862,0 0.93977,0.26181 1.18218,0.68603 l 0.95737,1.67518 z M -55.65402,4 -55.7701,4.0013 c -0.08883,0.01111 -0.15184,0.09211 -0.14073,0.18097 l 0.82087,6.5702 -3.83959,0.12837 -1.2565,-2.1986 C -60.25043,8.56953 -60.37024,8.5 -60.5,8.5 v 2.43165 l -0.9839,0.03476 C -61.77167,10.97601 -62,11.21206 -62,11.5 c 0,0.2879 0.22833,0.524 0.5161,0.5336 L -60.5,12.0664 V 14.5 l 0.0763,-0.0081 c 0.0992,-0.0214 0.18614,-0.0839 0.23761,-0.174 l 1.25647,-2.1997 3.83964,0.1284 -0.82211,6.5913 c 0,0.0895 0.07257,0.1621 0.16209,0.1621 h 0.09598 c 0.19865,0 0.37846,-0.1176 0.45809,-0.2996 l 2.78473,-6.3644 3.4604,0.1148 C -48.4257,12.4508 -48,12.0251 -48,11.5 l -5e-4,-0.03168 c -0.0175,-0.52484 -0.4572,-0.93612 -0.9822,-0.91862 l -3.4295,0.11321 -2.78374,-6.36332 C -55.27556,4.1176 -55.45537,4 -55.65402,4 Z"
+       id="path6558"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-flightmode-on"
+     transform="translate(-44)">
+    <rect
+       style="fill:none;fill-opacity:1;stroke:none"
+       id="rect8320"
+       width="22"
+       height="22"
+       x="-66"
+       y="-1.3322676e-15" />
+    <path
+       d="m -56.21803,9.78958 -0.68508,-5.48335 c -0.07961,-0.63685 0.37212,-1.21765 1.00897,-1.29726 l 0.07193,-0.0067 0.16819,-0.0023 c 0.59595,0 1.13542,0.35279 1.37422,0.89879 l 2.512,5.7423 2.752,-0.09084 c 1.0278,-0.03426 1.8965,0.73305 2.0045,1.73942 l 0.0102,0.14534 L -47,11.5 c 0,1.0774 -0.8734,1.9508 -1.9592,1.9508 l -2.8076,-0.0928 -2.513,5.7432 C -54.5186,19.6472 -55.05807,20 -55.65402,20 H -55.75 c -0.6418,0 -1.16209,-0.5203 -1.16209,-1.1621 0,-0.0482 0.003,-0.0963 0.009,-0.1441 l 0.6851,-5.4844 -2.14236,-0.0716 -0.95743,1.6761 c -0.24242,0.4243 -0.69357,0.6861 -1.18219,0.6861 -0.55228,0 -1,-0.4477 -1,-1 v -1.4664 l -0.16125,-0.0121 C -62.41891,12.9252 -63,12.2786 -63,11.5 c 0,-0.77859 0.58109,-1.42517 1.33792,-1.52149 L -61.5,9.96635 V 8.5 c 0,-0.55228 0.44772,-1 1,-1 0.48862,0 0.93977,0.26181 1.18218,0.68603 l 0.95737,1.67518 z M -55.65402,4 -55.7701,4.0013 c -0.08883,0.01111 -0.15184,0.09211 -0.14073,0.18097 l 0.82087,6.5702 -3.83959,0.12837 -1.2565,-2.1986 C -60.25043,8.56953 -60.37024,8.5 -60.5,8.5 v 2.43165 l -0.9839,0.03476 C -61.77167,10.97601 -62,11.21206 -62,11.5 c 0,0.2879 0.22833,0.524 0.5161,0.5336 L -60.5,12.0664 V 14.5 l 0.0763,-0.0081 c 0.0992,-0.0214 0.18614,-0.0839 0.23761,-0.174 l 1.25647,-2.1997 3.83964,0.1284 -0.82211,6.5913 c 0,0.0895 0.07257,0.1621 0.16209,0.1621 h 0.09598 c 0.19865,0 0.37846,-0.1176 0.45809,-0.2996 l 2.78473,-6.3644 3.4604,0.1148 C -48.4257,12.4508 -48,12.0251 -48,11.5 l -5e-4,-0.03168 c -0.0175,-0.52484 -0.4572,-0.93612 -0.9822,-0.91862 l -3.4295,0.11321 -2.78374,-6.36332 C -55.27556,4.1176 -55.45537,4 -55.65402,4 Z"
+       id="path8322"
+       fill="currentColor"
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="network-wired-activated"
+     transform="translate(-59,3)">
+    <g
+       id="g2939">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.45455"
+         id="rect1618"
+         width="32"
+         height="32"
+         x="228"
+         y="-5" />
+      <path
+         id="rect1648"
+         class="ColorScheme-Text"
+         d="m 251,0 c -1.108,0 -2,0.892 -2,2 v 6 c 0,1.108 0.892,2 2,2 h 2 v 12.5 c 0,0.277 0.223,0.5 0.5,0.5 0.277,0 0.5,-0.223 0.5,-0.5 V 10 h 2 c 1.108,0 2,-0.892 2,-2 V 2 c 0,-1.108 -0.892,-2 -2,-2 z m -16,1 c -1.662,0 -3,1.338 -3,3 v 1 1 9 c 0,1.662 1.338,3 3,3 h 6 v 4 h -2.5 c -0.277,0 -0.5,0.223 -0.5,0.5 0,0.277 0.223,0.5 0.5,0.5 h 13 c 0.277,0 0.5,-0.223 0.5,-0.5 0,-0.277 -0.223,-0.5 -0.5,-0.5 H 249 v -4 h 2.5 c 0.277,0 0.5,-0.223 0.5,-0.5 0,-0.277 -0.223,-0.5 -0.5,-0.5 H 241 235 c -1.108,0 -2,-0.892 -2,-2 V 6 5 4 c 0,-1.108 0.892,-2 2,-2 h 1 1 10.5 C 247.777,2 248,1.777 248,1.5 248,1.223 247.777,1 247.5,1 H 237 236 Z m 16,0 h 5 c 0.554,0 1,0.446 1,1 v 1 h -7 V 2 c 0,-0.554 0.446,-1 1,-1 z m -1,3 h 7 v 4 c 0,0.554 -0.446,1 -1,1 h -5 c -0.554,0 -1,-0.446 -1,-1 z m -8,14 h 6 v 4 h -6 z"
+         fill="currentColor" />
+    </g>
+  </g>
+  <g
+     id="network-vpn"
+     transform="translate(0,59.000004)">
+    <rect
+       id="rect1601"
+       x="274"
+       y="53.999996"
+       width="32"
+       height="32"
+       fill="none"
+       style="stroke-width:1.45455" />
+    <path
+       id="path1899"
+       d="M 289.81641,58.617188 A 1.0001,1.0001 0 0 0 289.47266,58.75 l -0.60157,0.373047 c -2.51331,1.509579 -5.18664,2.503658 -8.03906,2.988281 A 1.0001,1.0001 0 0 0 280,63.095703 v 6.109375 c 0,2.737389 0.81744,5.193496 2.45117,7.230469 1.63374,2.036973 4.04341,3.648196 7.17969,4.892578 a 1.0001,1.0001 0 0 0 0.73828,0 c 3.13631,-1.244382 5.54596,-2.855603 7.17969,-4.892578 C 299.18255,74.398571 300,71.942463 300,69.205078 v -6.109375 a 1.0001,1.0001 0 0 0 -0.83203,-0.984375 c -2.85672,-0.485357 -5.53411,-1.480697 -8.05078,-2.99414 L 290.52734,58.75 a 1.0001,1.0001 0 0 0 -0.71093,-0.132812 z M 290,59.599609 l 0.60156,0.373047 c 2.61961,1.575345 5.42034,2.617067 8.39844,3.123047 v 6.109375 c 0,5.088002 -2.95185,8.795613 -9,11.195313 -6.04808,-2.3997 -9,-6.107311 -9,-11.195313 v -6.109375 c 2.97812,-0.50598 5.77886,-1.547702 8.39844,-3.123047 z"
+       class="ColorScheme-Text"
+       fill="currentColor" />
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+# 如承 OS 1.0 安装器 ISO —— GRUB 菜单（模板，build-iso.sh 复制成 iso/boot/grub/grub.cfg）
+#
+# 默认项 = 直接进文本安装器。内核参数 rucheng.install 让 systemd 单元
+# rucheng-installer.service（ConditionKernelCommandLine）在 tty1 上拉起 rucheng-installer；
+# 配 text 是为了不进 Plymouth、不进 SDDM —— 装系统不需要桌面。
+#
+# 同样是隐藏菜单：3 秒内按任意键才弹出下面这些条目，不按就进第一项。
+# 待机画面用 background_image 铺 idle.png，否则 gfxterm 是纯黑底。
+#
+# 注意：GRUB 内没有中文字体（DejaVu，无 CJK 字形），菜单文字必须英文。
+
+set default=0
+set timeout=3
+set timeout_style=hidden
+
+insmod all_video
+insmod gfxterm
+insmod png
+insmod gfxterm_background
+set gfxmode=1280x800x32,1280x800,1024x768x32,1024x768,auto
+set gfxpayload=keep
+terminal_output gfxterm
+background_image ($root)/boot/grub/themes/rucheng/idle.png
+
+loadfont ($root)/boot/grub/fonts/small.pf2
+loadfont ($root)/boot/grub/fonts/item.pf2
+loadfont ($root)/boot/grub/fonts/item-big.pf2
+loadfont ($root)/boot/grub/fonts/title.pf2
+set theme=($root)/boot/grub/themes/rucheng/theme.txt
+export theme
+
+menuentry "Install Rucheng OS 1.0" {
+    linux /casper/vmlinuz boot=casper nopersistent noprompt text locale=zh_CN.UTF-8 rucheng.install
+    initrd /casper/initrd.img
+}
+menuentry "Install Rucheng OS 1.0 — Safe graphics" {
+    linux /casper/vmlinuz boot=casper nopersistent noprompt text nomodeset locale=zh_CN.UTF-8 rucheng.install
+    initrd /casper/initrd.img
+}
+menuentry "Try Rucheng OS — live desktop" {
+    linux /casper/vmlinuz boot=casper nopersistent noprompt quiet splash vt.global_cursor_default=0 locale=zh_CN.UTF-8
+    initrd /casper/initrd.img
+}
+menuentry "Rescue — text shell" {
+    linux /casper/vmlinuz boot=casper nopersistent noprompt text systemd.unit=multi-user.target locale=zh_CN.UTF-8
+    initrd /casper/initrd.img
+}
+menuentry "Power off" {
+    halt
+}

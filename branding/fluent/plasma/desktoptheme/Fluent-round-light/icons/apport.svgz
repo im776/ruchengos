@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   id="svg2"
+   viewBox="0 0 54 32"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   sodipodi:docname="apport.svgz"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1368"
+     inkscape:window-height="711"
+     id="namedview12"
+     showgrid="true"
+     inkscape:zoom="7.375"
+     inkscape:cx="37.152542"
+     inkscape:cy="21.084746"
+     inkscape:window-x="0"
+     inkscape:window-y="29"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid136" />
+  </sodipodi:namedview>
+  <defs
+     id="defs3051">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+      .ColorScheme-Text {
+        color:#31363b;
+      }
+      </style>
+  </defs>
+  <g
+     id="22-22-apport">
+    <path
+       id="path7"
+       style="fill:currentColor;fill-opacity:1;stroke:none"
+       class="ColorScheme-Text"
+       d="m 6,15 c -0.5539994,0 -1,0.446001 -1,1 h 1 z m 0,1 v 2 h 2 v -2 z m 2,0 H 9 V 15 H 8 Z m 0,2 v 1 H 9 V 18 Z M 6,18 H 5 v 1 h 1 z m 7,-3 v 1 h 1 v -1 z m 1,1 v 2 h 2 v -2 z m 2,0 h 1 c 0,-0.553999 -0.446001,-1 -1,-1 z m 0,2 v 1 h 1 v -1 z m -2,0 h -1 v 1 h 1 z m -5,3 v 2 h 4 v -2 z m 4,2 v 2 h 2 v -2 z m 2,2 v 2 h 1 c 0.553999,0 1,-0.446001 1,-1 V 25 Z M 9,23 H 7 v 2 H 9 Z M 7,25 H 5 v 1 c 0,0.553999 0.4460006,1 1,1 h 1 z" />
+    <path
+       id="path9"
+       d="M 0,10 V 32 H 22 V 10 Z"
+       style="fill:none" />
+    <path
+       id="rect348"
+       style="fill:currentColor;fill-opacity:1;stroke:none"
+       d="M 6 13 C 4.3380017 13 3 14.338002 3 16 L 3 26 C 3 27.661998 4.3380017 29 6 29 L 16 29 C 17.661998 29 19 27.661998 19 26 L 19 16 C 19 14.338002 17.661998 13 16 13 L 6 13 z M 6 14 L 16 14 C 17.107999 14 18 14.892001 18 16 L 18 26 C 18 27.107999 17.107999 28 16 28 L 6 28 C 4.8920011 28 4 27.107999 4 26 L 4 16 C 4 14.892001 4.8920011 14 6 14 z "
+       class="ColorScheme-Text" />
+  </g>
+  <g
+     id="apport">
+    <path
+       id="path12"
+       class="ColorScheme-Text"
+       d="m 29,8 v 2 h 2 V 8 Z m 2,2 v 3 h 3 v -3 z m 3,0 h 2 V 8 h -2 z m 0,3 v 2 h 2 v -2 z m -3,0 h -2 v 2 h 2 z m 9,-5 v 2 h 2 V 8 Z m 2,2 v 3 h 3 v -3 z m 3,0 h 2 V 8 h -2 z m 0,3 v 2 h 2 v -2 z m -3,0 h -2 v 2 h 2 z m -8,5 v 2 h 8 v -2 z m 8,2 v 2 h 2 v -2 z m 2,2 v 2 h 2 V 22 Z M 34,20 h -2 v 2 h 2 z m -2,2 h -2 v 2 h 2 z"
+       style="fill:currentColor;fill-opacity:1;stroke:none" />
+    <path
+       id="path14"
+       d="M 22,0 V 32 H 54 V 0 Z"
+       style="fill:none" />
+    <path
+       id="rect410"
+       style="fill:currentColor;fill-opacity:1;stroke:none"
+       d="M 30 4 C 27.784002 4 26 5.7840022 26 8 L 26 24 C 26 26.215998 27.784002 28 30 28 L 46 28 C 48.215998 28 50 26.215998 50 24 L 50 8 C 50 5.7840022 48.215998 4 46 4 L 30 4 z M 30 5 L 46 5 C 47.661998 5 49 6.3380017 49 8 L 49 24 C 49 25.661998 47.661998 27 46 27 L 30 27 C 28.338002 27 27 25.661998 27 24 L 27 8 C 27 6.3380017 28.338002 5 30 5 z "
+       class="ColorScheme-Text" />
+  </g>
+</svg>

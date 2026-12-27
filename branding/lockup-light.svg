@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200">
+  <rect x="8" y="8" width="184" height="184" rx="44" fill="#ffffff" stroke="#dfe8fb" stroke-width="4"/>
+  <g transform="translate(20,22) scale(0.32)">
+    <polygon points="128,146 178,98 232,98 232,404 128,404" fill="#2b67ff"/>
+    <polygon points="232,98 346,98 420,172 420,244 372,292 232,292" fill="#2b67ff"/>
+    <polygon points="232,170 330,170 360,200 360,214 334,240 232,240" fill="#ffffff"/>
+    <polygon points="250,292 344,292 412,404 318,404" fill="#2b67ff"/>
+    <polygon points="232,98 178,98 128,146 128,178 176,128 232,128" fill="#0f39b3" opacity="0.55"/>
+    <polygon points="420,172 420,244 372,292 398,238 398,184" fill="#0f39b3" opacity="0.45"/>
+    <polygon points="344,292 412,404 382,404 320,302" fill="#0f39b3" opacity="0.45"/>
+  </g>
+  <text x="224" y="112" font-family="Noto Sans CJK SC, Noto Sans, sans-serif" font-size="76" font-weight="700" fill="#ffffff" letter-spacing="4">如承 OS</text>
+  <text x="228" y="160" font-family="Noto Sans, sans-serif" font-size="26" fill="#9db9ee" letter-spacing="6">RUCHENG 1.0</text>
+</svg>
