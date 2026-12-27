@@ -1,5 +1,7 @@
 # 如承 OS 1.0（Rucheng OS · 深邃蓝 v3）
 
+中文 | [English](README.en.md)
+
 基于 **Ubuntu 24.04 (noble) + KDE Plasma 5.27** 的可启动 Live 系统，内置 **[如承 Rucheng](https://github.com/im776/rucheng)**（C++20 Agent 内核 + 本地 Web UI）。品牌：白底蓝色棱角「R」；v2 改为 Win10 深色任务栏风格 + 蓝色 hero 壁纸 + 持久化；v3 补上现代开机流程（GRUB 图形主题 → Plymouth 品牌开机画面 → 如承启动闪屏）和 Win11 风格窗口按钮；v4 改为 **Win10 浅色主题**（以 **Fluent Round**（vinceliuice/Fluent-kde, GPLv3）为圆角/控件基底改造成如承蓝 + 浅灰圆按钮 + 左对齐标题），并加入**常驻如承助手**（任务栏 Win10 搜索框 + 圆形 R 按钮 + 助手面板）和系统级 AI 功能（终端的失败命令一键「让如承修」、本地快捷系统指令）。v5 收口体验与安全：GRUB 菜单改成**按键才弹**、加**安装器**、失败命令**落盘/外发前脱敏**、关掉 baloo 文件索引与无意义 timer。
 
 ![桌面](artifacts/screenshot-1-desktop.png)
