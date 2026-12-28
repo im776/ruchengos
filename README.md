@@ -14,7 +14,7 @@
 | `rucheng-os-1.0-installer-amd64.iso` | 1.8 GB，**安装器 ISO**：同一份 squashfs，默认项直接进文本安装器（见「安装器」） |
 | `*.iso.sha256` | SHA-256 校验值 |
 | `persist.img`（8 GB，ext4，卷标 `casper-rw`） | VM 用的持久化盘（已格式化干净，默认被 `qemu-start.sh` / `run-vm-gui.sh` 自动挂载） |
-| `artifacts/` | 实机截图：桌面（v4 浅色 + 搜索框）、如承对话、登录、持久化、GRUB 菜单、Plymouth 开机画面、KSplash 闪屏、窗口圆形按钮、助手面板（v4）；另有图标、壁纸。⚠️ 这批图取自 **v4 构建（12/23）**：如承对话那张还是普通的 Falkon 窗口（现在是 Edge App 模式的无地址栏窗口），GRUB 那张还是 3 项旧菜单（v5 起 6 项且默认隐藏）—— v5 之后没重拍过 |
+| `artifacts/` | 实机截图：桌面（v4 浅色 + 搜索框）、如承对话、登录、持久化、GRUB 菜单、Plymouth 开机画面、KSplash 闪屏、窗口圆形按钮、助手面板（v4）；另有图标、壁纸。⚠️ 这批图取自 **v4 构建（12/23）**：如承对话那张（`screenshot-2-rucheng-chat.png`）还是普通的 Falkon 窗口、官网用的是 `screenshot-9-edge.png` 那张 Edge 窗口（两者都还是带标签栏的普通窗口；现在是 Edge App 模式的无地址栏窗口），GRUB 那张还是 3 项旧菜单（v5 起 6 项且默认隐藏）—— v5 之后没重拍过 |
 
 ## 外观（v2）
 
