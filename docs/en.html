@@ -81,24 +81,24 @@
 <section class="alt" id="shots">
   <div class="wrap">
     <h2 class="title">Screenshots</h2>
-    <p class="sub">All captured from a real boot under QEMU (KVM + UEFI) — not mockups.</p>
+    <p class="sub">All captured from a real boot under QEMU (KVM + UEFI) — not mockups. This batch comes from the v4 build; captions note where v5 changed the behaviour.</p>
     <div class="shots">
       <figure class="shot"><a href="img/desktop.jpg"><img src="img/desktop.jpg" alt="Rucheng OS desktop" loading="lazy"></a>
         <figcaption>Desktop: light Win10-style taskbar, Rucheng search box, hero wallpaper</figcaption></figure>
       <figure class="shot"><a href="img/assistant.jpg"><img src="img/assistant.jpg" alt="Rucheng Assistant panel" loading="lazy"></a>
         <figcaption>Assistant panel: starting it launches the local service; replies stream over SSE</figcaption></figure>
       <figure class="shot"><a href="img/chat.jpg"><img src="img/chat.jpg" alt="Rucheng chat" loading="lazy"></a>
-        <figcaption>Rucheng itself: an Edge app-mode window with no address bar (C++20 core + local web UI)</figcaption></figure>
+        <figcaption>Rucheng web UI: C++20 core plus a local web UI served on 127.0.0.1:8787 (shot from the v4 build, when it still opened in a normal browser window; today it opens address-bar-less in Edge app mode)</figcaption></figure>
       <figure class="shot"><a href="img/buttons.jpg"><img src="img/buttons.jpg" alt="Rounded window and round buttons" loading="lazy"></a>
         <figcaption>Fluent rounded windows with hand-drawn round buttons (restore turns into a double box)</figcaption></figure>
       <figure class="shot"><a href="img/grub.jpg"><img src="img/grub.jpg" alt="GRUB menu" loading="lazy"></a>
-        <figcaption>GRUB: hidden by default, any key within 3 s reveals it; includes "no save", Safe graphics, Rescue</figcaption></figure>
+        <figcaption>GRUB graphical menu (rounded highlight bars, custom fonts). This shot is the earlier 3-entry version; since v5 the menu is hidden until you press a key and also offers "no save", "English" and "Rescue"</figcaption></figure>
       <figure class="shot"><a href="img/plymouth.jpg"><img src="img/plymouth.jpg" alt="Plymouth splash" loading="lazy"></a>
         <figcaption>Plymouth splash (two-step module with a 24-frame dot ring)</figcaption></figure>
       <figure class="shot"><a href="img/ksplash.jpg"><img src="img/ksplash.jpg" alt="KSplash" loading="lazy"></a>
         <figcaption>KSplash (the look-and-feel splash replaced with the Rucheng one)</figcaption></figure>
       <figure class="shot"><a href="img/login.jpg"><img src="img/login.jpg" alt="SDDM login" loading="lazy"></a>
-        <figcaption>SDDM login screen (auto-login by default; account rucheng / rucheng)</figcaption></figure>
+        <figcaption>SDDM login screen (auto-login is the default; this is the manual-login view, account rucheng / rucheng)</figcaption></figure>
       <figure class="shot"><a href="img/persistence.jpg"><img src="img/persistence.jpg" alt="Persistence check" loading="lazy"></a>
         <figcaption>Persistence check: files written and the wallpaper change survive a reboot</figcaption></figure>
     </div>

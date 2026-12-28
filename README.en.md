@@ -25,7 +25,7 @@ being written to disk or sent to a model**, and baloo indexing plus six pointles
 | `rucheng-os-1.0-installer-amd64.iso` | 1.8 GB, **installer ISO**: same squashfs, default entry goes straight into the text installer (see "Installer") |
 | `*.iso.sha256` | SHA-256 checksums |
 | `persist.img` (8 GB, ext4, label `casper-rw`) | Persistence disk for the VM (freshly formatted; auto-attached by `vm.sh` / `run-vm-gui.sh`) |
-| `artifacts/` | Screenshots from a real boot: desktop (v4 light + search box), Rucheng chat, login, persistence, GRUB menu, Plymouth splash, KSplash, round window buttons, assistant panel; plus icons and wallpapers |
+| `artifacts/` | Screenshots from a real boot: desktop (v4 light + search box), Rucheng chat, login, persistence, GRUB menu, Plymouth splash, KSplash, round window buttons, assistant panel; plus icons and wallpapers. ⚠️ This batch was captured from the **v4 build**: the chat shot still shows a normal Falkon window (today it opens address-bar-less in Edge app mode) and the GRUB shot shows the old 3-entry menu (6 entries and hidden-by-default since v5) — not re-shot since v5 |
 
 ## Look and feel (v2 → v4)
 

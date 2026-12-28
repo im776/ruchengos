@@ -82,24 +82,24 @@
 <section class="alt" id="shots">
   <div class="wrap">
     <h2 class="title">实机截图</h2>
-    <p class="sub">全部是在 QEMU（KVM + UEFI）里真实启动后抓的屏幕，不是设计稿。</p>
+    <p class="sub">全部是在 QEMU（KVM + UEFI）里真实启动后抓的屏幕，不是设计稿。这批图取自 v4 构建，v5 改动过的地方在图注里注明了。</p>
     <div class="shots">
       <figure class="shot"><a href="img/desktop.jpg"><img src="img/desktop.jpg" alt="如承 OS 桌面" loading="lazy"></a>
         <figcaption>桌面：Win10 浅色任务栏 + 如承搜索框 + hero 壁纸</figcaption></figure>
       <figure class="shot"><a href="img/assistant.jpg"><img src="img/assistant.jpg" alt="如承助手面板" loading="lazy"></a>
         <figcaption>如承助手面板：面板打开即拉起本地服务，SSE 逐字回复</figcaption></figure>
       <figure class="shot"><a href="img/chat.jpg"><img src="img/chat.jpg" alt="如承对话" loading="lazy"></a>
-        <figcaption>如承本体：Edge App 模式的无地址栏窗口（C++20 内核 + 本地 Web UI）</figcaption></figure>
+        <figcaption>如承 Web UI：C++20 内核 + 本地 Web UI，界面跑在本机 127.0.0.1:8787（图取自 v4 构建，当时还是普通浏览器窗口；现在由 Edge App 模式打开无地址栏窗口）</figcaption></figure>
       <figure class="shot"><a href="img/buttons.jpg"><img src="img/buttons.jpg" alt="圆角窗口与圆形按钮" loading="lazy"></a>
         <figcaption>Fluent 圆角窗口 + 自绘圆形按钮（最大化后变双叠框还原）</figcaption></figure>
       <figure class="shot"><a href="img/grub.jpg"><img src="img/grub.jpg" alt="GRUB 菜单" loading="lazy"></a>
-        <figcaption>GRUB：默认隐藏，3 秒内按任意键弹出；含「不保存」「Safe graphics」「Rescue」</figcaption></figure>
+        <figcaption>GRUB 图形菜单（圆角高亮条 + 自定义字体）。图里是早期的 3 项版本；v5 起菜单默认隐藏、3 秒内按任意键才弹出，并多了「不保存」「English」「Rescue」</figcaption></figure>
       <figure class="shot"><a href="img/plymouth.jpg"><img src="img/plymouth.jpg" alt="Plymouth 开机画面" loading="lazy"></a>
         <figcaption>Plymouth 开机画面（two-step 模块 + 24 帧点环动画）</figcaption></figure>
       <figure class="shot"><a href="img/ksplash.jpg"><img src="img/ksplash.jpg" alt="KSplash 启动闪屏" loading="lazy"></a>
         <figcaption>KSplash 闪屏（LNF 的 splash 已换成如承版）</figcaption></figure>
       <figure class="shot"><a href="img/login.jpg"><img src="img/login.jpg" alt="SDDM 登录屏" loading="lazy"></a>
-        <figcaption>SDDM 登录屏（默认自动登录，账号 rucheng / rucheng）</figcaption></figure>
+        <figcaption>SDDM 登录屏（默认自动登录；这是手动登录时的样子，账号 rucheng / rucheng）</figcaption></figure>
       <figure class="shot"><a href="img/persistence.jpg"><img src="img/persistence.jpg" alt="持久化验证" loading="lazy"></a>
         <figcaption>持久化验证：写入的文件与壁纸改动经过重启仍保留</figcaption></figure>
     </div>
