@@ -13,6 +13,7 @@
 | `rucheng-os-1.0-amd64.iso` | 1.8 GB，BIOS + UEFI 混合可启动镜像（GRUB），默认进 Live 桌面 |
 | `rucheng-os-1.0-installer-amd64.iso` | 1.8 GB，**安装器 ISO**：同一份 squashfs，默认项直接进文本安装器（见「安装器」） |
 | `*.iso.sha256` | SHA-256 校验值 |
+| GitHub Release `v1.0` | 两个 ISO **不进 git**，以 Release 附件发布（单个上限 2GB，1.8GB 放得下）；上传脚本 `publish-release.sh`（走 API，不需要 gh CLI） |
 | `persist.img`（8 GB，ext4，卷标 `casper-rw`） | VM 用的持久化盘（已格式化干净，默认被 `qemu-start.sh` / `run-vm-gui.sh` 自动挂载） |
 | `artifacts/` | 实机截图：桌面（v4 浅色 + 搜索框）、如承对话、登录、持久化、GRUB 菜单、Plymouth 开机画面、KSplash 闪屏、窗口圆形按钮、助手面板（v4）；另有图标、壁纸。⚠️ 这批图取自 **v4 构建（12/23）**：如承对话那张（`screenshot-2-rucheng-chat.png`）还是普通的 Falkon 窗口、官网用的是 `screenshot-9-edge.png` 那张 Edge 窗口（两者都还是带标签栏的普通窗口；现在是 Edge App 模式的无地址栏窗口），GRUB 那张还是 3 项旧菜单（v5 起 6 项且默认隐藏）—— v5 之后没重拍过 |
 
@@ -90,7 +91,8 @@ captured/          从实机抓取并烘焙进 /etc/skel 的 KDE 配置（v2 深
 stage/             make-assets.py 生成的待装文件
 make-assets.py     生成启动器/desktop/图标/壁纸/skel 配置/favicon/SDDM 头像/开始按钮图标
 branding.sh        装 stage + LNF(org.rucheng.os.desktop) + SDDM 主题 + 配色 + skel 权限
-build-iso.sh       清理 chroot → initramfs → squashfs(xz) → grub-mkrescue（约 2 分钟）
+build-iso.sh       清理 chroot → initramfs → squashfs(xz) → grub-mkrescue ×2（Live + 安装器）
+publish-release.sh 把两个 ISO + sha256 传成 GitHub Release 附件（走 API）
 make-persist-img.sh / setup-ventoy-persist.sh   VM / Ventoy 持久化
 vm.sh               启动 Live 虚拟机（图形/无头、持久化、--gl、--sound 等开关，见 --help）
 run-install-vm.sh   图形窗口跑安装器 ISO（KVM+UEFI+一次性磁盘；装完 --installed 验独立启动）
